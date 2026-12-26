@@ -1,0 +1,18 @@
+ANVIL	2
+sketch	main_sketch	3	0	3	
+skhidden	1
+skframe		0	0	0	1	0	0	0	1	0
+skpoint	1	0	0
+skentity	2	1	1	0	0	10	0
+sketch	branch_sketch	3	0	3	
+skhidden	1
+skframe		0	0	40	1	0	0	0	6.123233995736766e-17	1
+skpoint	1	0	0
+skentity	2	1	1	0	0	6	0
+scale	0.001
+pxPerMeter	1024
+padding	8
+feature	main	extrude	base	0	0	0	1	1	80	0	24	0	0	0.10000000000000001
+profile	main_sketch	0
+feature	branch	extrude	union	0	0	0	1	1	40	0	24	0	0	0.10000000000000001
+profile	branch_sketch	0

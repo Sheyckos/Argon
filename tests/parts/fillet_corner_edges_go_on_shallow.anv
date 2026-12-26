@@ -1,0 +1,85 @@
+ANVIL	2
+sketch	E_sketch	3	0	14	
+skhidden	1
+skframe		0	0	0	1	0	0	0	1	0
+skpoint	1	-30.0	-30.0
+skpoint	2	30.0	-30.0
+skpoint	3	30.0	30.0
+skpoint	4	-30.0	30.0
+skentity	11	0	1	2	0	1	0
+skentity	12	0	2	3	0	1	0
+skentity	13	0	3	4	0	1	0
+skentity	14	0	4	1	0	1	0
+sketch	P1_sketch	3	0	14	
+skhidden	1
+skframe		-8.537979321435102e-16	-8.579920096103275e-16	20.0	0.8358734139029257	0.0	-0.5489222494399988	-0.2651330484227817	0.8756167319174036	-0.4037323437877237
+skpoint	1	-200.0	-200.0
+skpoint	2	200.0	-200.0
+skpoint	3	200.0	200.0
+skpoint	4	-200.0	200.0
+skentity	11	0	1	2	0	1	0
+skentity	12	0	2	3	0	1	0
+skentity	13	0	3	4	0	1	0
+skentity	14	0	4	1	0	1	0
+sketch	P2_sketch	3	0	14	
+skhidden	1
+skframe		0.0	0.0	20.0	0.9526085973103733	0.0	-0.304198718489022	-0.18467726396171139	0.7946299056358038	-0.5783231114566061
+skpoint	1	-200.0	-200.0
+skpoint	2	200.0	-200.0
+skpoint	3	200.0	200.0
+skpoint	4	-200.0	200.0
+skentity	11	0	1	2	0	1	0
+skentity	12	0	2	3	0	1	0
+skentity	13	0	3	4	0	1	0
+skentity	14	0	4	1	0	1	0
+sketch	P3_sketch	3	0	14	
+skhidden	1
+skframe		0.0	0.0	20.0	0.7974331112617883	-0.0	0.6034073525101797	0.22463155852845132	0.928123744770929	-0.2968618825404608
+skpoint	1	-200.0	-200.0
+skpoint	2	200.0	-200.0
+skpoint	3	200.0	200.0
+skpoint	4	-200.0	200.0
+skentity	11	0	1	2	0	1	0
+skentity	12	0	2	3	0	1	0
+skentity	13	0	3	4	0	1	0
+skentity	14	0	4	1	0	1	0
+sketch	P4_sketch	3	0	14	
+skhidden	1
+skframe		0.0	0.0	20.0	0.5683720305496078	-0.0	0.8227716784679183	-0.05846597744093239	0.9974720583313702	0.04038839350674858
+skpoint	1	-200.0	-200.0
+skpoint	2	200.0	-200.0
+skpoint	3	200.0	200.0
+skpoint	4	-200.0	200.0
+skentity	11	0	1	2	0	1	0
+skentity	12	0	2	3	0	1	0
+skentity	13	0	3	4	0	1	0
+skentity	14	0	4	1	0	1	0
+sketch	P5_sketch	3	0	14	
+skhidden	1
+skframe		2.6025686615480237e-16	1.3553136787021998e-15	20.0	0.9739768627045212	-0.0	0.2266474595407107	-0.17292606718723302	0.6464294414608517	0.7431188010673447
+skpoint	1	-200.0	-200.0
+skpoint	2	200.0	-200.0
+skpoint	3	200.0	200.0
+skpoint	4	-200.0	200.0
+skentity	11	0	1	2	0	1	0
+skentity	12	0	2	3	0	1	0
+skentity	13	0	3	4	0	1	0
+skentity	14	0	4	1	0	1	0
+scale	0.001
+pxPerMeter	1024
+padding	8
+feature	E	extrude	base	0	0	0	1	1	20.0	0	24	0	0	0.1
+profile	E_sketch	0
+feature	P1	extrude	subtract	0	0	0	1	1	200	0	24	0	0	0.1
+profile	P1_sketch	0
+feature	P2	extrude	subtract	0	0	0	1	1	200	0	24	0	0	0.1
+profile	P2_sketch	0
+feature	P3	extrude	subtract	0	0	0	1	1	200	0	24	0	0	0.1
+profile	P3_sketch	0
+feature	P4	extrude	subtract	0	0	0	1	1	200	0	24	0	0	0.1
+profile	P4_sketch	0
+feature	P5	extrude	subtract	0	0	0	1	1	200	0	24	0	0	0.1
+profile	P5_sketch	0
+feature	b1	fillet	union	0	0	0	1	1	1	0	24	0	0	1.0
+edge	P4/start	P5/start
+edge	P1/start	P2/start

@@ -1,0 +1,35 @@
+ANVIL	2
+sketch	plate_sketch	3	0	13	
+skhidden	1
+skframe		0	0	0	1	0	0	0	1	0
+skpoint	1	-30	-15
+skpoint	2	30	-15
+skpoint	3	30	15
+skpoint	4	-30	15
+skentity	5	0	1	2	0	1	0
+skentity	6	0	2	3	0	1	0
+skentity	7	0	3	4	0	1	0
+skentity	8	0	4	1	0	1	0
+skconstraint	9	1	5	0	0	0	
+skconstraint	10	2	6	0	0	0	
+skconstraint	11	1	7	0	0	0	
+skconstraint	12	2	8	0	0	0	
+sketch	hole1_sketch	3	0	3	
+skhidden	1
+skframe		-8	0	-1	1	0	0	0	1	0
+skpoint	1	0	0
+skentity	2	1	1	0	0	6	0
+sketch	hole2_sketch	3	0	3	
+skhidden	1
+skframe		8	0	-1	1	0	0	0	1	0
+skpoint	1	0	0
+skentity	2	1	1	0	0	6	0
+scale	0.001
+pxPerMeter	1024
+padding	8
+feature	plate	extrude	base	0	0	0	1	1	10	0	24	0	0	0.10000000000000001
+profile	plate_sketch	0
+feature	hole1	extrude	subtract	0	0	0	1	1	12	0	24	0	0	0.10000000000000001
+profile	hole1_sketch	0
+feature	hole2	extrude	subtract	0	0	0	1	1	12	0	24	0	0	0.10000000000000001
+profile	hole2_sketch	0

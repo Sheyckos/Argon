@@ -1,0 +1,20 @@
+ANVIL	2
+sketch	s1	3	0	100	
+skhidden	1
+skframe		0	0	0	1	0	0	0	1	0
+skpoint	1	0	0
+skentity	2	1	1	0	0	6	0
+sketch	s2	3	0	100	
+skhidden	1
+skframe		0	20	15	1	0	0	0	0	1
+skpoint	1	0	0
+skentity	2	1	1	0	0	6	0
+scale	0.001
+pxPerMeter	1024
+padding	8
+feature	c1	extrude	base	0	0	0	1	1	30	0	24	0	0	0.1
+profile	s1	0
+feature	c2	extrude	union	0	0	0	1	1	40	0	24	0	0	0.1
+profile	s2	0
+feature	fillet1	fillet	union	0	0	0	1	1	1	0	24	0	0	3
+edge	c1/side/e2	c2/side/e2

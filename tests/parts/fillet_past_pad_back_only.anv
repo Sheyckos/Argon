@@ -1,0 +1,183 @@
+ANVIL	2
+material	Steel	0.56	0.57	0.58	1	0.275	0.5	0	1.5	0.485
+sketch	sketch1	0	0	65	
+skhidden	1
+skafter	^
+skpoint	5	-44.01567456935128	23.719620406004985
+skpoint	6	2.4413610094917398e-15	-7.145214399096511e-15
+skpoint	8	0	-67.92058651627997
+skpoint	9	0	67.92058651627997
+skpoint	14	52.6061835722085	7.778511645296121
+skpoint	15	81.11617043171209	-5.608795787951213e-16
+skpoint	18	63.00772506914937	-2.273884679707882e-15
+skpoint	19	127.96813360451515	3.2426376613432367e-15
+skpoint	29	0	0
+skpoint	33	-44.01567456935128	23.719620406004985
+skpoint	34	-81.11617043171209	-4.70687722081566e-15
+skpoint	35	-52.6061835722085	7.778511645296118
+skpoint	36	-63.00772506914937	-5.494470533450438e-15
+skpoint	38	-81.11617043171209	-4.706875628079391e-15
+skpoint	39	-127.96813360451515	-3.297751941488732e-15
+skpoint	54	44.01567456935128	23.71962040600499
+skpoint	59	-153.56176032541816	0
+skpoint	60	153.56176032541816	0
+skentity	7	2	6	54	5	50	0
+skentity	12	0	8	9	0	1	1
+skentity	16	4	54	15	0	1	0
+skentity	20	0	15	19	0	1	0
+skentity	37	4	33	34	0	1	0
+skentity	40	0	38	39	0	1	0
+skentity	44	1	6	0	0	50	1
+skentity	56	0	6	54	0	1	1
+skentity	63	0	59	60	0	1	1
+skconstraint	10	10	8	0	0	-67.92058651627997	
+skconstraint	11	10	9	0	0	67.92058651627997	
+skconstraint	13	20	0	0	0	0	
+skconstraint	22	6	16	7	0	0	
+skconstraint	30	10	29	0	0	0	
+skconstraint	31	0	6	29	0	0	
+skconstraint	32	14	7	0	50	0	
+skconstraint	41	6	20	16	0	0	
+skconstraint	42	7	6	20	0	0	
+skconstraint	43	10	19	0	127.96813360451515	3.2441188238085516e-15	
+skconstraint	45	5	44	7	0	1	
+skconstraint	46	5	18	14	0	0	
+skconstraint	47	11	6	15	81.11617043171208	0	
+skconstraint	48	11	6	18	63.00772506914937	0	
+skconstraint	61	10	59	0	-153.56176032541816	0	
+skconstraint	62	10	60	0	153.56176032541816	0	
+skconstraint	64	15	56	63	28.319797152967745	0	
+skdimpos	32	48.39938473383548	61.6181923619938
+skdimpos	47	34.00679104373759	-30.356716435099155
+skdimpos	48	17.339474376483395	-15.403406237793329
+skdimpos	64	34.46672522061665	13.46326579203433
+skconaxis	13	12
+skconpair	13	54	5	0
+skconpair	13	16	37	0
+skconpair	13	20	40	0
+skconrays	64	4
+skref	refaxis|1	0	12
+skref	origin	29	0
+skref	refaxis|0	0	63
+skcontrol	16	14,18
+skcontrol	37	35,36
+sketch	sketch2	3	0	133	
+skhidden	1
+skafter	plane1
+skframe	plane:plane1	8.687059685143242e-15	50.99999999999999	0	1	-1.2246467991473532e-16	0	0	0	-1
+skpoint	1	-85.96813360451516	14
+skpoint	3	85.96813385969159	-13.999999999999998
+skpoint	4	-85.96813360451517	-13.999999999999998
+skpoint	13	104.83784658388282	0
+skpoint	15	-2.4413610094917414e-15	-0
+skpoint	18	-6.351329475656014e-15	14
+skpoint	26	-85.96813360451516	28.5
+skpoint	41	-85.96813360451517	-28.5
+skpoint	60	85.96813360451515	14
+skpoint	61	85.96813360451515	28.5
+skpoint	62	127.96813360451515	28.5
+skpoint	63	127.96813360451515	-28.5
+skpoint	64	85.96813385969159	-28.5
+skpoint	105	-127.96813334933873	28.5
+skpoint	107	-127.96813334933873	-28.5
+skpoint	121	127.96813360451513	28.5
+skentity	5	0	1	60	0	1	0
+skentity	7	0	3	4	0	1	0
+skentity	28	0	1	26	0	1	0
+skentity	45	0	41	4	0	1	0
+skentity	70	0	60	61	0	1	0
+skentity	71	0	61	62	0	1	0
+skentity	72	0	63	64	0	1	0
+skentity	73	0	64	3	0	1	0
+skentity	75	0	62	63	0	1	0
+skentity	106	0	105	26	0	1	0
+skentity	108	0	107	41	0	1	0
+skentity	124	0	105	107	0	1	0
+skconstraint	9	1	5	0	0	0	
+skconstraint	11	1	7	0	0	0	
+skconstraint	16	10	15	0	-2.4413610094917414e-15	-0	
+skconstraint	17	1	13	15	0	0	
+skconstraint	19	8	18	5	0	0	
+skconstraint	20	2	18	15	0	0	
+skconstraint	29	2	28	0	0	0	
+skconstraint	46	2	45	0	0	0	
+skconstraint	76	7	1	45	0	0	
+skconstraint	84	17	3	5	28	0	
+skconstraint	85	5	45	28	0	0	
+skconstraint	102	5	45	73	0	1	
+skconstraint	103	5	70	28	0	1	
+skconstraint	109	1	108	0	0	0	
+skconstraint	110	1	106	0	0	0	
+skconstraint	116	1	71	0	0	0	
+skconstraint	117	1	72	0	0	0	
+skconstraint	120	17	61	72	57	0	
+skconstraint	122	10	121	0	127.96813360451513	28.5	
+skconstraint	123	0	62	121	0	0	
+skconstraint	125	2	124	0	0	0	
+skconstraint	126	12	61	62	42	0	
+skconstraint	127	12	64	63	41.999999744823555	0	
+skconstraint	128	2	75	0	0	0	
+skconstraint	129	2	73	0	0	0	
+skconstraint	130	2	70	0	0	0	
+skconstraint	131	5	108	72	0	1	
+skconstraint	132	17	107	7	14.500000000000004	0	
+skdimpos	84	-79.58550102418364	-39.94275678015102
+skdimstyle	84	-1	-1	-1	-1	1	0	0
+skdimpos	120	64.03144684586866	2.6758164964152398
+skdimpos	126	-13.890177667677222	43.51647898846332
+skdimpos	127	11.878257813535328	-21.781330020045218
+skdimpos	132	-33.32510921757273	-0.4150512780499582
+skcondriven	132
+skref	origin	15	0
+skref	extrude1/side/e20 | thicken3/extrude1/side/e20/wall1	121	0
+scale	0.001
+defaultmaterial	Steel
+color	dim:sketch2.d132	4282893567
+color	dim:sketch2.d84	4278255465
+pxPerMeter	1024
+padding	8
+counter	chamfer	1
+counter	extrude	1
+counter	fillet	10
+counter	offsetsurface	1
+counter	plane	1
+counter	sketch	2
+counter	splitline	1
+counter	thicken	3
+feature	extrude1	extrude	newbody	0	0	0	1	1	57	0	12	1	0	0.1
+fmaterial	Steel
+extrudeend	4
+surface	0
+profile	sketch1	0
+feature	thicken3	thicken	union	0	0	0	1	1	1	0	24	0	0	0.1
+surfaceface	extrude1/side/e7
+surfaceopts	0	1	0.0025	1	1	0
+feature	plane1	plane	union	0	0	0	1	1	0	90	24	0	0	0.1
+fname	tangent
+otherside	1
+planeref	3	1	0	0	0
+planerel	2	0	0	1
+planeref	2	thicken3/extrude1/side/e7/offset	0	0	0
+feature	splitline1	splitline	newbody	0	0	0	1	1	1	0	24	0	0	5
+splittarget	thicken3/extrude1/side/e40/offset
+splitway	2
+profile	sketch2	0
+feature	offsetsurface1	offsetsurface	newbody	0	0	0	1	1	0	0	24	0	0	0.1
+surfaceface	splitline1/thicken3/extrude1/side/e40/offset/s3
+surfaceface	splitline1/thicken3/extrude1/side/e37/offset/s2
+surfaceface	splitline1/thicken3/extrude1/side/e7/offset/s2
+surfaceface	splitline1/thicken3/extrude1/side/e16/offset/s2
+surfaceface	splitline1/thicken3/extrude1/side/e20/offset/s3
+feature	thicken2	thicken	union	0	0	0	1	1	1	0	24	0	0	0.1
+fmaterial	Steel
+surfaceface	offsetsurface1/splitline1/thicken3/extrude1/side/e7/offset/s2
+surfaceopts	0	1	0.0025	5	0	0
+feature	fillet8	fillet	union	0	0	0	1	1	1	0	24	0	0	9.599999999999993
+edge	thicken2/offsetsurface1/splitline1/thicken3/extrude1/side/e16/offset/s2/wall2	thicken2/offsetsurface1/splitline1/thicken3/extrude1/side/e20/offset/s3/wall4
+edge	thicken2/offsetsurface1/splitline1/thicken3/extrude1/side/e16/offset/s2/wall1	thicken2/offsetsurface1/splitline1/thicken3/extrude1/side/e20/offset/s3/wall3
+edge	thicken2/offsetsurface1/splitline1/thicken3/extrude1/side/e16/offset/s2/wall2	thicken2/offsetsurface1/splitline1/thicken3/extrude1/side/e40/offset/s3/wall5
+edge	thicken2/offsetsurface1/splitline1/thicken3/extrude1/side/e16/offset/s2/wall1	thicken2/offsetsurface1/splitline1/thicken3/extrude1/side/e40/offset/s3/wall4
+feature	fillet9	fillet	union	0	0	0	1	1	1	0	24	0	0	4.999999999999999
+edge	thicken2/offsetsurface1/splitline1/thicken3/extrude1/side/e16/offset/s2/wall2	thicken2/offsetsurface1/splitline1/thicken3/extrude1/side/e7/offset/s2/offset
+feature	fillet10	fillet	union	0	0	0	1	1	1	0	24	0	0	5.1
+edge	thicken2/offsetsurface1/splitline1/thicken3/extrude1/side/e16/offset/s2/wall1	thicken2/offsetsurface1/splitline1/thicken3/extrude1/side/e7/offset/s2/offset

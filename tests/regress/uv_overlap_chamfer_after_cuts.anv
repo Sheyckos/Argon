@@ -1,0 +1,41 @@
+ANVIL	2
+sketch	s0_sketch	3	0	10	
+skhidden	1
+skframe		1	-1	-0.86568196782786488	1	0	0	0	-0	1
+skpoint	1	0	0
+skpoint	2	1.1427996935858844	0
+skpoint	3	0	1.6478237307135726
+skpoint	7	0	2.0597796633919656
+skpoint	8	0	-0.41195593267839314
+skentity	4	0	1	2	0	1	0
+skentity	5	0	2	3	0	1	0
+skentity	6	0	3	1	0	1	0
+skentity	9	0	8	7	0	1	1
+sketch	s1_sketch	3	0	3	
+skhidden	1
+skframe		-0.5	-0.6526228550105857	-0.70152053250850477	1	0	0	0	6.123233995736766e-17	1
+skpoint	1	0	0
+skentity	2	1	1	0	0	0.5	0
+sketch	s2_sketch	3	0	9	
+skhidden	1
+skframe		0	-0.72699308945854346	-0.98212083973266462	1	0	0	0	-0	1
+skpoint	1	0	0
+skpoint	2	0	-0.81129210898001891
+skpoint	3	0	0.81129210898001891
+skpoint	6	0	1.0141151362250236
+skpoint	7	0	-1.0141151362250236
+skentity	4	2	1	2	3	0.81129210898001891	0
+skentity	5	0	3	2	0	1	0
+skentity	8	0	7	6	0	1	1
+scale	1
+pxPerMeter	1024
+padding	8
+feature	s0	revolve	base	0	0	0	360	1	1	0	6	0	0	0.10000000000000001
+profile	s0_sketch	9
+feature	s1	extrude	subtract	0	0	0	1	1	1.3447947603560007	0	16	0	0	0.10000000000000001
+profile	s1_sketch	0
+feature	s2	revolve	subtract	0	0	0	360	1	1	0	6	0	0	0.10000000000000001
+seam	138.98745320608205
+profile	s2_sketch	8
+feature	b1	chamfer	union	0	0	0	1	1	1	0	24	0	0	0.043937192703862871
+edge	s0/side/e4	s0/side/e5

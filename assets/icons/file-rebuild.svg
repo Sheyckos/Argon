@@ -1,0 +1,12 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M3.21 9.645C3.979 6.777 6.098 4.464 8.888 3.449C11.678 2.433 14.787 2.843 17.22 4.546L18.023 3.399L18.996 9.03L14.696 8.15L15.499 7.003C13.869 5.862 11.784 5.587 9.914 6.268C8.043 6.949 6.623 8.499 6.108 10.421Z" fill="url(#file-rebuild-g0)"/>
+<mask id="file-rebuild-o0" maskUnits="userSpaceOnUse" x="1" y="0" width="20" height="12" fill="black"><rect fill="white" x="1" y="0" width="20" height="12"/><path d="M3.21 9.645C3.979 6.777 6.098 4.464 8.888 3.449C11.678 2.433 14.787 2.843 17.22 4.546L18.023 3.399L18.996 9.03L14.696 8.15L15.499 7.003C13.869 5.862 11.784 5.587 9.914 6.268C8.043 6.949 6.623 8.499 6.108 10.421Z"/></mask>
+<path d="M3.21 9.645C3.979 6.777 6.098 4.464 8.888 3.449C11.678 2.433 14.787 2.843 17.22 4.546L18.023 3.399L18.996 9.03L14.696 8.15L15.499 7.003C13.869 5.862 11.784 5.587 9.914 6.268C8.043 6.949 6.623 8.499 6.108 10.421Z" stroke-width="1.8" stroke-linejoin="round" stroke="#626262" stroke-opacity="0.32" mask="url(#file-rebuild-o0)"/>
+<path d="M20.79 14.355C20.021 17.223 17.902 19.536 15.112 20.551C12.322 21.567 9.213 21.157 6.78 19.454L5.977 20.601L5.004 14.97L9.304 15.85L8.501 16.997C10.131 18.138 12.216 18.413 14.086 17.732C15.957 17.051 17.377 15.501 17.892 13.579Z" fill="url(#file-rebuild-g1)"/>
+<mask id="file-rebuild-o1" maskUnits="userSpaceOnUse" x="3" y="11" width="20" height="12" fill="black"><rect fill="white" x="3" y="11" width="20" height="12"/><path d="M20.79 14.355C20.021 17.223 17.902 19.536 15.112 20.551C12.322 21.567 9.213 21.157 6.78 19.454L5.977 20.601L5.004 14.97L9.304 15.85L8.501 16.997C10.131 18.138 12.216 18.413 14.086 17.732C15.957 17.051 17.377 15.501 17.892 13.579Z"/></mask>
+<path d="M20.79 14.355C20.021 17.223 17.902 19.536 15.112 20.551C12.322 21.567 9.213 21.157 6.78 19.454L5.977 20.601L5.004 14.97L9.304 15.85L8.501 16.997C10.131 18.138 12.216 18.413 14.086 17.732C15.957 17.051 17.377 15.501 17.892 13.579Z" stroke-width="1.8" stroke-linejoin="round" stroke="#626262" stroke-opacity="0.32" mask="url(#file-rebuild-o1)"/>
+<defs>
+<linearGradient id="file-rebuild-g0" x1="3.21" y1="2.433" x2="5.578" y2="10.421" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#64A6E4"/><stop offset="1" stop-color="#1E67AB"/></linearGradient>
+<linearGradient id="file-rebuild-g1" x1="5.004" y1="13.579" x2="7.372" y2="21.567" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#64A6E4"/><stop offset="1" stop-color="#1E67AB"/></linearGradient>
+</defs>
+</svg>

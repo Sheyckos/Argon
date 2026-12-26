@@ -1,0 +1,52 @@
+ANVIL	2
+variable	var1	80
+sketch	sketch1	0	0	30	
+skhidden	1
+skpoint	1	0	0
+skpoint	2	93.266067090823967	0
+skpoint	3	93.266067090823967	86.601010674034029
+skpoint	4	0	86.601010674034029
+skpoint	13	0	0
+skentity	5	0	1	2	0	1	0
+skentity	6	0	2	3	0	1	0
+skentity	7	0	3	4	0	1	0
+skentity	8	0	4	1	0	1	0
+skconstraint	9	1	5	0	0	0	
+skconstraint	10	2	6	0	0	0	
+skconstraint	11	1	7	0	0	0	
+skconstraint	12	2	8	0	0	0	
+skconstraint	14	10	13	0	0	0	
+skconstraint	15	0	1	13	0	0	
+skref	origin	13	0
+sketch	sketch2	3	0	6	
+skframe	plane:plane1	0	0	143	1	0	0	0	1	0
+skpoint	1	-1.1967607743386577e-18	5.3076474138383548e-18
+skpoint	3	0	0
+skentity	2	1	1	0	0	137.34606333796557	0
+skconstraint	4	10	3	0	0	0	
+skconstraint	5	0	1	3	0	0	
+skref	origin	3	0
+sketch	sketch3	1	0	41	
+skpoint	4	-127.85376613945942	-350.17010293009497
+skpoint	6	106.59706707318301	-71.2588329267289
+skpoint	7	-1.1967607743386577e-18	143
+skpoint	17	-1.1967607743386577e-18	143
+skpoint	40	54.424503759420872	-264.06505410783865
+skentity	8	4	4	7	0	1	0
+skconstraint	18	10	17	0	-1.1967607743386577e-18	143	
+skconstraint	19	0	7	17	0	0	
+skref	origin	4	0
+skref	skpoint|sketch2|1	17	0
+skcontrol	8	40,6
+scale	0.001
+pxPerMeter	1024
+padding	8
+counter	extrude	1
+counter	plane	1
+counter	sketch	3
+counter	sweep	2
+feature	plane1	plane	union	0	0	0	1	1	143	0	24	0	0	0.10000000000000001
+planeref	3	0	0	0	0
+feature	sweep1	sweep	union	0	0	0	1	1	1	0	35	1	0	5
+sweeppath	sketch3
+profile	sketch2	0

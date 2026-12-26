@@ -1,0 +1,27 @@
+ANVIL	2
+sketch	s0_sketch	3	0	3	
+skhidden	1
+skframe		0	-0.48360544202600986	-0.37553189780389129	1	0	0	0	6.123233995736766e-17	1
+skpoint	1	0	0
+skentity	2	1	1	0	0	0.47016281386509745	0
+sketch	s1_sketch	3	0	3	
+skhidden	1
+skframe		0.5	-0.83186010612758832	-0.65356257489709901	1	0	0	0	1	0
+skpoint	1	0	0
+skentity	2	1	1	0	0	0.5	0
+sketch	s2_sketch	3	0	3	
+skhidden	1
+skframe		-0.42814285804112173	-0.43605938615776885	-0.48210523746107858	1	0	0	0	1	0
+skpoint	1	0	0
+skentity	2	1	1	0	0	1.0714367035881933	0
+scale	1
+pxPerMeter	1024
+padding	8
+feature	s0	extrude	base	0	0	0	1	1	1.7675136254525681	0	12	0	0	0.10000000000000001
+profile	s0_sketch	0
+feature	s1	extrude	union	0	0	0	1	1	0.62076337477950561	0	24	0	0	0.10000000000000001
+profile	s1_sketch	0
+feature	s2	extrude	union	0	0	0	1	1	2.78117435356133	0	32	0	0	0.10000000000000001
+profile	s2_sketch	0
+feature	b1	chamfer	union	0	0	0	1	1	1	0	24	0	0	0.17587202405053409
+edge	s0/side/e2	s1/side/e2

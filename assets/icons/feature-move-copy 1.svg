@@ -1,0 +1,28 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<use xlink:href="#stroke0_307_910" fill="url(#paint0_linear_307_910)"/>
+<mask id="stroke1_307_910" maskUnits="userSpaceOnUse" x="0.604492" y="10" width="12" height="12" fill="black">
+<rect fill="white" x="0.604492" y="10" width="12" height="12"/>
+<use xlink:href="#stroke0_307_910"/>
+</mask>
+<path d="M2.60449 21H10.6045C11.1568 21 11.6045 20.5523 11.6045 20V12C11.6045 11.4477 11.1568 11 10.6045 11H2.60449C2.05221 11 1.60449 11.4477 1.60449 12V20C1.60449 20.5523 2.05221 21 2.60449 21Z" stroke-width="1.8" stroke-linejoin="round" stroke="#626262" stroke-opacity="0.31" mask="url(#stroke1_307_910)"/>
+<use xlink:href="#stroke2_307_910" fill="url(#paint1_linear_307_910)"/>
+<mask id="stroke3_307_910" maskUnits="userSpaceOnUse" x="11.3955" y="2" width="12" height="12" fill="black">
+<rect fill="white" x="11.3955" y="2" width="12" height="12"/>
+<use xlink:href="#stroke2_307_910"/>
+</mask>
+<path d="M13.3955 13H21.3955C21.9478 13 22.3955 12.5523 22.3955 12V4C22.3955 3.44771 21.9478 3 21.3955 3H13.3955C12.8432 3 12.3955 3.44771 12.3955 4V12C12.3955 12.5523 12.8432 13 13.3955 13Z" stroke-width="1.8" stroke-linejoin="round" stroke="#626262" stroke-opacity="0.31" mask="url(#stroke3_307_910)"/>
+<path d="M6.52588 9.73693V6.96C6.52588 6.42981 6.95569 6 7.48588 6H9.52585" stroke-width="1.6" stroke="#D9D9D9"/>
+<path d="M12.0024 5.99997L9.13574 3.75647V8.24348L12.0024 5.99997Z" fill="#D9D9D9"/>
+<defs>
+<linearGradient id="paint0_linear_307_910" x1="2.74315" y1="20.5294" x2="4.17746" y2="10.8296" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#9C9C9C"/>
+</linearGradient>
+<linearGradient id="paint1_linear_307_910" x1="15.0731" y1="13" x2="14.9601" y2="2.52623" gradientUnits="userSpaceOnUse">
+<stop offset="0.15" stop-color="#82BEE5"/>
+<stop offset="1" stop-color="#1E67AB"/>
+</linearGradient>
+<path id="stroke0_307_910" d="M10.6045 21H2.60449C2.05221 21 1.60449 20.5523 1.60449 20V12C1.60449 11.4477 2.05221 11 2.60449 11H10.6045C11.1568 11 11.6045 11.4477 11.6045 12V20C11.6045 20.5523 11.1568 21 10.6045 21Z"/>
+<path id="stroke2_307_910" d="M21.3955 13H13.3955C12.8432 13 12.3955 12.5523 12.3955 12V4C12.3955 3.44771 12.8432 3 13.3955 3H21.3955C21.9478 3 22.3955 3.44771 22.3955 4V12C22.3955 12.5523 21.9478 13 21.3955 13Z"/>
+</defs>
+</svg>

@@ -1,0 +1,39 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g transform="translate(-6.4 -9.6) scale(1.45)">
+<path d="M16.8096 11.4531H15.6787C15.5823 10.536 15.2452 9.6904 14.1904 9.64355L12.8887 9.58887V16.0615C12.8888 16.491 13.1676 16.8622 13.5938 16.916C14.026 16.9705 14.4969 17 14.6963 17L14.6953 17.998H9.30469L9.30371 17C9.50314 17 9.97404 16.9705 10.4062 16.916C10.8324 16.8622 11.1113 16.491 11.1113 16.0615V9.58887L9.80957 9.64355C8.75481 9.6904 8.41768 10.536 8.32129 11.4531H7.19043L7.27441 8.13672C7.70801 8.13672 8.32162 8.20605 10.7969 8.20605H13.2031C15.6784 8.20605 16.292 8.13672 16.7256 8.13672L16.8096 11.4531Z" fill="url(#ann_t)"/>
+<defs>
+<linearGradient id="ann_t" x1="12" y1="7.5" x2="12" y2="19" gradientUnits="userSpaceOnUse">
+<stop stop-color="#64A6E4"/>
+<stop offset="1" stop-color="#2B6296"/>
+</linearGradient>
+</defs>
+</g>
+<g filter="url(#filter0_i_eye)">
+<path d="M17.2293 16.0341C21.4113 16.3846 23.3527 19.5451 24 20.1762C22.8673 21.7781 20.693 23.8071 17.1076 23.9845C12.9905 24.1883 10.3883 21.8249 9.48071 20.1762C10.1288 19.0356 12.5777 15.6443 17.2293 16.0341Z" fill="url(#paint0_radial_eye)"/>
+</g>
+<g filter="url(#filter1_f_eye)">
+<path d="M16.8746 16.6315C17.5069 16.6316 18.0993 16.8007 18.611 17.0944C18.5365 17.0842 18.4607 17.0769 18.3834 17.0768C17.4749 17.0768 16.7362 17.8039 16.7164 18.7077C16.7683 18.702 16.8213 18.6999 16.8746 18.6999C17.662 18.7001 18.3004 19.3383 18.3004 20.1257C18.3004 20.222 18.2894 20.3159 18.2711 20.4069C18.3083 20.4094 18.3456 20.4128 18.3834 20.4128C19.3042 20.4126 20.0504 19.6656 20.0504 18.7448C20.0504 18.7163 20.0469 18.688 20.0455 18.6599C20.2519 19.1056 20.3678 19.6022 20.3678 20.1257C20.3676 22.055 18.804 23.6187 16.8746 23.6188C14.9452 23.6188 13.3807 22.0551 13.3805 20.1257C13.3806 18.1961 14.9451 16.6315 16.8746 16.6315Z" fill="black" fill-opacity="0.82" style="mix-blend-mode:luminosity"/>
+</g>
+<circle cx="16.8743" cy="20.1254" r="1.4259" fill="#191919" fill-opacity="0.82"/>
+<defs>
+<filter id="filter0_i_eye" x="9.48071" y="16.0031" width="14.5193" height="8.59377" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1"/>
+<feGaussianBlur stdDeviation="0.3"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_eye"/>
+</filter>
+<filter id="filter1_f_eye" x="13.2805" y="16.5315" width="7.1873" height="7.1873" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="0.05" result="effect1_foregroundBlur_eye"/>
+</filter>
+<radialGradient id="paint0_radial_eye" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16.7403 20) rotate(90) scale(4.40844 8.00715)">
+<stop offset="0.300916" stop-color="white"/>
+<stop offset="1" stop-color="#575757"/>
+</radialGradient>
+</defs>
+</svg>

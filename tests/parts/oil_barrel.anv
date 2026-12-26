@@ -1,0 +1,392 @@
+ANVIL	2
+variable	height1	880
+variable	hd2	height1/2
+variable	revSides	30
+variable	var1	572
+material	Worn blue paint	0.33	0.42	0.36	0	0.5	1	0	1.4500000476837158	0.508
+mgraph	23
+mnode	1	texcoord	0	290	0
+mnode	2	edge	240	0	0
+mvalue	2	Radius	10	10	10
+mnode	3	noise	240	290	0
+mvalue	3	Detail	6	6	6
+mvalue	3	Roughness	0.6499999761581421	0.6499999761581421	0.6499999761581421
+mvalue	3	Scale	0.11999999731779099	0.11999999731779099	0.11999999731779099
+mnode	4	noise	240	580	0
+mvalue	4	Detail	6	6	6
+mvalue	4	Roughness	0.6000000238418579	0.6000000238418579	0.6000000238418579
+mvalue	4	Scale	0.009999999776482582	0.009999999776482582	0.009999999776482582
+mnode	6	math	480	0	0
+mnode	7	maprange	720	0	0
+mvalue	7	From Max	1.7100000381469727	1.7100000381469727	1.7100000381469727
+mvalue	7	From Min	0.5600000023841858	0.5600000023841858	0.5600000023841858
+mnode	8	maprange	480	290	0
+mvalue	8	From Max	1.149999976158142	1.149999976158142	1.149999976158142
+mvalue	8	From Min	0.15000000596046448	0.15000000596046448	0.15000000596046448
+mnode	11	ramp	720	580	0
+mstop	11	0.30000001192092896	0.10000000149011612	0.029999999329447746	0.009999999776482582
+mstop	11	0.699999988079071	0.30000001192092896	0.10000000149011612	0.02500000037252903
+mnode	12	ramp	720	870	0
+mstop	12	0.3499999940395355	1	1	1
+mstop	12	0.75	0.36859095096588135	0.36859095096588135	0.36859095096588135
+mnode	13	math	960	870	1
+mnode	14	math	960	290	1
+mnode	15	mixcolor	960	0	0
+mvalue	15	A	0.0036972397938370705	0.2271365523338318	0.4478708803653717
+mvalue	15	B	0.6200000047683716	0.6200000047683716	0.6399999856948853
+mnode	16	mixcolor	1200	0	0
+mnode	17	mixcolor	1440	0	1
+mvalue	17	Fac	1	1	1
+mnode	18	mixcolor	960	580	0
+mvalue	18	A	0.1668722778558731	0.1668722778558731	0.1668722778558731
+mvalue	18	B	0.3636039197444916	0.3636039197444916	0.3636039197444916
+mnode	20	bump	1200	870	0
+mvalue	20	Distance	0.10000000149011612	0.10000000149011612	0.10000000149011612
+mnode	21	principled	1680	0	0
+mnode	22	output	1920	0	0
+mnode	9	maprange	480	580	0
+mvalue	9	From Max	0.699999988079071	0.699999988079071	0.699999988079071
+mvalue	9	From Min	0.5799999833106995	0.5799999833106995	0.5799999833106995
+mnode	10	math	720	290	6
+mnode	5	noise	240	870	0
+mvalue	5	Detail	3	3	3
+mvalue	5	Scale	0.009999999776482582	0.009999999776482582	0.009999999776482582
+mnode	19	mixcolor	1203.5113525390625	582.6332397460938	0
+mvalue	19	B	0.744530200958252	0.744530200958252	0.744530200958252
+mlink	1	Object	3	Vector
+mlink	2	Convex	6	A
+mlink	3	Fac	6	B
+mlink	6	Value	7	Value
+mlink	1	Object	4	Vector
+mlink	4	Fac	9	Value
+mlink	2	Concave	8	Value
+mlink	9	Result	10	A
+mlink	8	Result	10	B
+mlink	1	Object	5	Vector
+mlink	5	Fac	11	Fac
+mlink	5	Fac	12	Fac
+mlink	7	Result	15	Fac
+mlink	15	Color	16	A
+mlink	10	Value	16	Fac
+mlink	11	Color	16	B
+mlink	16	Color	17	A
+mlink	12	Color	17	B
+mlink	17	Color	21	Base Color
+mlink	7	Result	14	A
+mlink	10	Value	14	B
+mlink	14	Value	21	Metallic
+mlink	7	Result	18	Fac
+mlink	18	Color	19	A
+mlink	10	Value	19	Fac
+mlink	19	Color	21	Roughness
+mlink	10	Value	13	A
+mlink	7	Result	13	B
+mlink	13	Value	20	Height
+mlink	20	Normal	21	Normal
+mlink	21	BSDF	22	Surface
+facematerial	fillet1/revolve1/side/e125 | revolve1/side/e127	Worn blue paint
+facematerial	fillet1/revolve1/side/e125 | revolve1/side/e96	Worn blue paint
+facematerial	fillet1/revolve1/side/e127 | revolve1/side/e129	Worn blue paint
+facematerial	fillet1/revolve1/side/e129 | revolve1/side/e321	Worn blue paint
+facematerial	fillet1/revolve1/side/e83 | revolve1/side/e86	Worn blue paint
+facematerial	fillet1/revolve1/side/e83 | revolve1/side/e87	Worn blue paint
+facematerial	fillet1/revolve1/side/e86 | revolve1/side/e96	Worn blue paint
+facematerial	fillet2/revolve2/side/e593 | revolve2/side/e83	Worn blue paint
+facematerial	fillet2/revolve2/side/e602 | revolve2/side/e603	Worn blue paint
+facematerial	fillet2/revolve2/side/e602 | revolve2/side/e86	Worn blue paint
+facematerial	fillet2/revolve2/side/e603 | revolve2/side/e607	Worn blue paint
+facematerial	fillet2/revolve2/side/e607 | revolve2/side/e608	Worn blue paint
+facematerial	fillet2/revolve2/side/e608 | revolve2/side/e677	Worn blue paint
+facematerial	fillet2/revolve2/side/e777 | revolve2/side/e778	Worn blue paint
+facematerial	fillet2/revolve2/side/e777 | revolve2/side/e781	Worn blue paint
+facematerial	fillet2/revolve2/side/e778 | revolve2/side/e792	Worn blue paint
+facematerial	fillet2/revolve2/side/e782 | revolve2/side/e796	Worn blue paint
+facematerial	fillet2/revolve2/side/e791 | revolve2/side/e792	Worn blue paint
+facematerial	fillet2/revolve2/side/e791 | revolve2/side/e797	Worn blue paint
+facematerial	fillet2/revolve2/side/e796 | revolve2/side/e797	Worn blue paint
+facematerial	fillet2/revolve2/side/e83 | revolve2/side/e86	Worn blue paint
+facematerial	fillet3/revolve2/side/e593 | revolve2/side/e83	Worn blue paint
+facematerial	fillet3/revolve2/side/e602 | revolve2/side/e86	Worn blue paint
+facematerial	fillet3/revolve2/side/e603 | revolve2/side/e607	Worn blue paint
+facematerial	fillet3/revolve2/side/e608 | revolve2/side/e677	Worn blue paint
+facematerial	fillet3/revolve2/side/e777 | revolve2/side/e781	Worn blue paint
+facematerial	fillet3/revolve2/side/e778 | revolve2/side/e792	Worn blue paint
+facematerial	fillet3/revolve2/side/e782 | revolve2/side/e796	Worn blue paint
+facematerial	fillet3/revolve2/side/e791 | revolve2/side/e797	Worn blue paint
+facematerial	fillet4/revolve2/side/e602 | revolve2/side/e603	Worn blue paint
+facematerial	fillet4/revolve2/side/e607 | revolve2/side/e608	Worn blue paint
+facematerial	fillet4/revolve2/side/e777 | revolve2/side/e778	Worn blue paint
+facematerial	fillet4/revolve2/side/e791 | revolve2/side/e792	Worn blue paint
+facematerial	fillet4/revolve2/side/e796 | revolve2/side/e797	Worn blue paint
+facematerial	fillet4/revolve2/side/e83 | revolve2/side/e86	Worn blue paint
+facematerial	mirror1/1/fillet1/mirror1/1/revolve1/side/e125 | mirror1/1/revolve1/side/e127	Worn blue paint
+facematerial	mirror1/1/fillet1/mirror1/1/revolve1/side/e125 | mirror1/1/revolve1/side/e96	Worn blue paint
+facematerial	mirror1/1/fillet1/mirror1/1/revolve1/side/e127 | mirror1/1/revolve1/side/e129	Worn blue paint
+facematerial	mirror1/1/fillet1/mirror1/1/revolve1/side/e129 | mirror1/1/revolve1/side/e321	Worn blue paint
+facematerial	mirror1/1/fillet1/mirror1/1/revolve1/side/e83 | mirror1/1/revolve1/side/e86	Worn blue paint
+facematerial	mirror1/1/fillet1/mirror1/1/revolve1/side/e83 | mirror1/1/revolve1/side/e87	Worn blue paint
+facematerial	mirror1/1/fillet1/mirror1/1/revolve1/side/e86 | mirror1/1/revolve1/side/e96	Worn blue paint
+facematerial	mirror1/1/revolve1/side/e125	Worn blue paint
+facematerial	mirror1/1/revolve1/side/e127	Worn blue paint
+facematerial	mirror1/1/revolve1/side/e129	Worn blue paint
+facematerial	mirror1/1/revolve1/side/e318	Worn blue paint
+facematerial	mirror1/1/revolve1/side/e32	Worn blue paint
+facematerial	mirror1/1/revolve1/side/e321	Worn blue paint
+facematerial	mirror1/1/revolve1/side/e44	Worn blue paint
+facematerial	mirror1/1/revolve1/side/e70	Worn blue paint
+facematerial	mirror1/1/revolve1/side/e83	Worn blue paint
+facematerial	mirror1/1/revolve1/side/e86	Worn blue paint
+facematerial	mirror1/1/revolve1/side/e87	Worn blue paint
+facematerial	mirror1/1/revolve1/side/e96	Worn blue paint
+facematerial	revolve1/side/e125	Worn blue paint
+facematerial	revolve1/side/e127	Worn blue paint
+facematerial	revolve1/side/e129	Worn blue paint
+facematerial	revolve1/side/e318	Worn blue paint
+facematerial	revolve1/side/e32	Worn blue paint
+facematerial	revolve1/side/e321	Worn blue paint
+facematerial	revolve1/side/e44	Worn blue paint
+facematerial	revolve1/side/e70	Worn blue paint
+facematerial	revolve1/side/e83	Worn blue paint
+facematerial	revolve1/side/e86	Worn blue paint
+facematerial	revolve1/side/e87	Worn blue paint
+facematerial	revolve1/side/e96	Worn blue paint
+facematerial	revolve2/side/e318	Worn blue paint
+facematerial	revolve2/side/e32	Worn blue paint
+facematerial	revolve2/side/e411	Worn blue paint
+facematerial	revolve2/side/e44	Worn blue paint
+facematerial	revolve2/side/e593	Worn blue paint
+facematerial	revolve2/side/e602	Worn blue paint
+facematerial	revolve2/side/e603	Worn blue paint
+facematerial	revolve2/side/e607	Worn blue paint
+facematerial	revolve2/side/e608	Worn blue paint
+facematerial	revolve2/side/e677	Worn blue paint
+facematerial	revolve2/side/e70	Worn blue paint
+facematerial	revolve2/side/e773	Worn blue paint
+facematerial	revolve2/side/e774	Worn blue paint
+facematerial	revolve2/side/e776	Worn blue paint
+facematerial	revolve2/side/e777	Worn blue paint
+facematerial	revolve2/side/e778	Worn blue paint
+facematerial	revolve2/side/e779	Worn blue paint
+facematerial	revolve2/side/e780	Worn blue paint
+facematerial	revolve2/side/e781	Worn blue paint
+facematerial	revolve2/side/e782	Worn blue paint
+facematerial	revolve2/side/e791	Worn blue paint
+facematerial	revolve2/side/e792	Worn blue paint
+facematerial	revolve2/side/e796	Worn blue paint
+facematerial	revolve2/side/e797	Worn blue paint
+facematerial	revolve2/side/e83	Worn blue paint
+facematerial	revolve2/side/e831	Worn blue paint
+facematerial	revolve2/side/e86	Worn blue paint
+sketch	sketch2	1	0	837	
+skname	surfaceProfile1
+skhidden	1
+skpoint	7	286.5341469206764	634.5392025064596
+skpoint	30	286.5341469206764	620.5392025064594
+skpoint	31	294.835624332326	604.6220959626862
+skpoint	34	293.8938824207312	611.6220959626862
+skpoint	52	265.103486837689	600.6220959626862
+skpoint	59	295.103486837689	600.6220959626862
+skpoint	62	289.5341469206764	563.2041603912814
+skpoint	64	294.835624332326	596.6220959626862
+skpoint	66	290.6243282104334	576.6523791648982
+skpoint	68	293.8938824207312	589.6220959626862
+skpoint	98	280.467976349573	678.7053940316879
+skpoint	107	286.5341469206764	662.0387273650211
+skpoint	116	286.5341469206764	695.3720606983545
+skpoint	393	288.13023547424467	454.1885356072169
+skpoint	565	0	-2114.7790475069705
+skpoint	566	0	2114.7790475069705
+skpoint	572	-2537.7348570083645	0
+skpoint	573	2537.7348570083645	0
+skpoint	599	286.5341469206764	695.3720606983545
+skpoint	600	280.467976349573	712.0387273650213
+skpoint	601	286.5341469206764	728.7053940316879
+skpoint	604	286.5341469206764	728.7053940316878
+skpoint	605	280.467976349573	745.3720606983545
+skpoint	606	286.5341469206764	762.0387273650211
+skpoint	676	286.5341469206764	880.0000000000001
+skpoint	753	288.3410828076638	272.75739805211225
+skpoint	754	299.63005696545224	311.8791352345017
+skpoint	755	288.3410828076638	293.66845091331044
+skpoint	756	296.5405070695254	304.46421548427736
+skpoint	757	287.63005696545224	316.8791352345017
+skpoint	758	299.63005696545224	321.8791352345017
+skpoint	760	289.53414692067645	345.21369533858416
+skpoint	761	290.6286728203819	337.5552211131134
+skpoint	762	296.5405070695254	329.2940549847261
+skpoint	763	288.3410828076638	262.75739805211225
+skpoint	764	276.3410828076638	244.4240647187789
+skpoint	765	288.3410828076638	226.09073138544557
+skpoint	767	286.86960882496635	363.85765464029777
+skpoint	768	288.13023547424467	377.56166956900637
+skpoint	769	288.3410828076638	152.75739805211225
+skpoint	770	288.3410828076638	-5.1815356463402706e-24
+skpoint	788	276.3410828076638	207.75739805211225
+skpoint	789	288.3410828076638	189.4240647187789
+skpoint	790	288.3410828076638	226.0907313854456
+skpoint	793	276.3410828076638	171.09073138544557
+skpoint	794	288.3410828076638	152.75739805211225
+skpoint	795	288.3410828076638	189.42406471877894
+skpoint	800	300.63005696545224	316.8791352345017
+skpoint	825	244.23145862164554	454.1885356072169
+skpoint	829	288.0062413651663	544.3562785123842
+skpoint	830	288.13023547424467	530.8154016454274
+skentity	32	4	7	31	0	1	0
+skentity	44	2	52	64	31	30	0
+skentity	60	0	52	59	0	1	1
+skentity	70	4	62	64	0	1	0
+skentity	83	0	107	98	0	1	0
+skentity	86	0	98	116	0	1	0
+skentity	569	0	565	566	0	1	1
+skentity	576	0	572	573	0	1	1
+skentity	593	0	7	107	0	1	0
+skentity	602	0	599	600	0	1	0
+skentity	603	0	600	601	0	1	0
+skentity	607	0	604	605	0	1	0
+skentity	608	0	605	606	0	1	0
+skentity	677	0	606	676	0	1	0
+skentity	773	4	753	754	0	1	0
+skentity	774	2	757	754	758	13	0
+skentity	775	0	757	800	0	1	1
+skentity	776	4	760	758	0	1	0
+skentity	777	0	763	764	0	1	0
+skentity	778	0	764	765	0	1	0
+skentity	780	4	760	393	0	1	0
+skentity	781	0	753	763	0	1	0
+skentity	782	0	769	770	0	1	0
+skentity	791	0	788	789	0	1	0
+skentity	792	0	790	788	0	1	0
+skentity	796	0	793	794	0	1	0
+skentity	797	0	795	793	0	1	0
+skentity	826	0	393	825	0	1	1
+skentity	831	4	62	393	0	1	0
+skconstraint	45	6	44	32	0	0	
+skconstraint	47	2	30	7	0	0	
+skconstraint	58	14	44	0	30	0	
+skconstraint	74	11	64	31	8	0	
+skconstraint	316	5	86	83	0	0	
+skconstraint	549	8	59	44	0	0	
+skconstraint	567	10	565	0	0	-2114.7790475069705	
+skconstraint	568	10	566	0	0	2114.7790475069705	
+skconstraint	574	10	572	0	-2537.7348570083645	0	
+skconstraint	575	10	573	0	2537.7348570083645	0	
+skconstraint	585	13	68	34	22	0	
+skconstraint	590	13	30	7	14.000000000000114	0	
+skconstraint	594	2	593	0	0	0	
+skconstraint	595	20	0	0	0	0	
+skconstraint	596	17	59	593	8.569339917012599	0	
+skconstraint	678	2	677	0	0	0	
+skconstraint	679	17	676	576	880	0	height1
+skconstraint	680	2	116	107	0	0	
+skconstraint	685	15	86	83	140	0	
+skconstraint	689	13	62	7	71.33504211517811	0	
+skconstraint	690	17	606	569	573.0682938413528	0	
+skconstraint	692	1	60	0	0	0	
+skconstraint	693	17	107	60	61.41663140233493	0	
+skconstraint	740	17	62	593	3	0	
+skconstraint	741	13	62	66	13.448218773616759	0	
+skconstraint	798	0	790	765	0	0	
+skconstraint	799	7	770	576	0	0	
+skconstraint	801	8	800	774	0	0	
+skconstraint	803	1	775	0	0	0	
+skconstraint	804	6	776	774	0	0	
+skconstraint	805	14	774	0	13	0	
+skconstraint	806	13	754	758	10	0	
+skconstraint	807	20	0	0	0	0	
+skconstraint	808	7	755	781	0	0	
+skconstraint	809	11	753	763	10	0	
+skconstraint	810	5	777	778	0	1	
+skconstraint	811	0	769	794	0	0	
+skconstraint	812	2	782	0	0	0	
+skconstraint	817	2	781	0	0	0	
+skconstraint	821	17	764	781	12	0	
+skconstraint	822	11	763	769	110	0	
+skconstraint	823	11	107	606	100	0	
+skconstraint	824	2	768	393	0	0	
+skconstraint	827	1	826	0	0	0	
+skconstraint	833	6	780	776	0	0	
+skconstraint	834	0	599	116	0	0	
+skconstraint	835	2	830	393	0	0	
+skconstraint	836	6	70	831	0	0	
+skdimpos	58	21.042782498980046	3.742256829176881
+skdimstyle	58	1	2	-1	1	0	-8.567863587363547	5.80510186195977
+skdimpos	74	10.273136986140912	0.4516448056988338
+skdimstyle	74	1	-1	-1	-1	0	0	0	-1	-1	2.1096839665612777	1.3414506482436632
+skdimtext	74	1	0	a=std%0A<DIM>
+skdimpos	585	18.96068958537444	-6.562919789332341
+skdimpos	590	11.925637198304287	-3.0753948461805294
+skdimpos	596	8.453309210639134	16.597618769612723
+skdimstyle	596	-1	-1	-1	-1	1	0	0
+skdimpos	679	387.05320663214326	20.89088295772308
+skdimstyle	679	-1	-1	-1	-1	1	0	0
+skdimpos	685	20.164089136144867	1.511112014246919
+skdimstyle	685	1	-1	-1	-1	0	0	0
+skdimpos	689	36.77152143204614	0.2974332583165733
+skdimpos	690	-15.340809711231778	113.3356921640584
+skdimpos	693	59.311882937497614	-3.2572148493322857
+skdimpos	740	0.17496395156177869	1.9824155261698024
+skdimpos	741	15.943025796600637	5.21920828252496
+skdimpos	805	44.1955634816747	3.615168679716305
+skdimpos	806	16.405075225850908	-1.3483875737124436
+skdimpos	809	25.611452220635215	1.1995578178941741
+skdimpos	821	-14.359782492707438	32.42893782109638
+skdimpos	822	54.95463386615137	-1.9984072530895105
+skdimpos	823	-42.03613570240728	50.619789622689495
+skconaxis	595	60
+skconpair	595	68	34	0
+skconaxis	807	775
+skconpair	807	762	756	0
+skcondiameter	690
+skconrays	685	6
+skref	refaxis|2	0	569
+skref	refaxis|0	0	576
+skcontrol	32	30,34
+skcontrol	70	66,68
+skcontrol	773	755,756
+skcontrol	776	761,762
+skcontrol	780	767,768
+skcontrol	831	829,830
+skpattern	598	0	0	83,86	599,600,601,604,605,606	602,603,607,608	count=3	spacing=33.33333333333332	angle=90	flip=0	equal=1	off=2	label=0:27.040176421086528:-45.9993811746607	label=1:-54.84824978328027:-0.465402223021556	label=2:32.94550230615181:-49.41825409979117
+skpattern	787	0	0	778,777	788,789,790,793,794,795	791,792,796,797	count=3	spacing=36.666666666666664	angle=90	flip=1	equal=1	off=2
+scale	0.001
+color	plane:plane1	4294934016
+color	sketch:sketch1	4289374905
+color	sketch:sketch2	4294934016
+colorvar	pirpul	4294934016
+colorlink	plane:plane1	pirpul
+colorlink	sketch:sketch2	pirpul
+planesize	plane1	-400	400	-400	400
+pxPerMeter	1024
+padding	8
+counter	fillet	4
+counter	knit	3
+counter	mirror	1
+counter	plane	1
+counter	revolve	2
+counter	sketch	2
+feature	plane1	plane	union	0	0	0	1	1	1	90	24	0	0	0.1
+fname	mirrorPlane
+planeref	3	0	0	0	0
+expr	offset	hd2
+feature	revolve2	revolve	newbody	0	0	0	360	1	1	0	30	1	0	0.1
+surface	0
+planeref	4	2	0	0	0
+profile	sketch2	0
+feature	fillet3	fillet	union	0	0	0	1	1	1	0	24	0	0	8.200000000000001
+segments	1
+edge	revolve2/side/e608	revolve2/side/e677
+edge	revolve2/side/e603	revolve2/side/e607
+edge	revolve2/side/e602	revolve2/side/e86
+edge	revolve2/side/e593	revolve2/side/e83
+edge	revolve2/side/e777	revolve2/side/e781
+edge	revolve2/side/e778	revolve2/side/e792
+edge	revolve2/side/e791	revolve2/side/e797
+edge	revolve2/side/e782	revolve2/side/e796
+feature	fillet4	fillet	union	0	0	0	1	1	1	0	30	1	0	5
+segments	1
+edge	revolve2/side/e796	revolve2/side/e797
+edge	revolve2/side/e791	revolve2/side/e792
+edge	revolve2/side/e777	revolve2/side/e778
+edge	revolve2/side/e83	revolve2/side/e86
+edge	revolve2/side/e602	revolve2/side/e603
+edge	revolve2/side/e607	revolve2/side/e608

@@ -1,0 +1,43 @@
+ANVIL	2
+sketch	s0_sketch	3	0	9	
+skhidden	1
+skframe		1	0.2580316104332443	-0.33512750672839053	1	0	0	0	-0	1
+skpoint	1	0	0
+skpoint	2	0	-1.0128130551246348
+skpoint	3	0	1.0128130551246348
+skpoint	6	0	1.2660163189057936
+skpoint	7	0	-1.2660163189057936
+skentity	4	2	1	2	3	1.0128130551246348	0
+skentity	5	0	3	2	0	1	0
+skentity	8	0	7	6	0	1	1
+sketch	s1_sketch	3	0	9	
+skhidden	1
+skframe		1	0.75754095075463956	-0.83970688856234954	1	0	0	0	-0	1
+skpoint	1	0	0
+skpoint	2	0	-0.49310546649639736
+skpoint	3	0	0.49310546649639736
+skpoint	6	0	0.61638183312049666
+skpoint	7	0	-0.61638183312049666
+skentity	4	2	1	2	3	0.49310546649639736	0
+skentity	5	0	3	2	0	1	0
+skentity	8	0	7	6	0	1	1
+sketch	s2_sketch	3	0	9	
+skhidden	1
+skframe		1	-1	0.13594091482714066	1	0	0	0	-0	1
+skpoint	1	0	0
+skpoint	2	0	-0.51476659343232112
+skpoint	3	0	0.51476659343232112
+skpoint	6	0	0.64345824179040134
+skpoint	7	0	-0.64345824179040134
+skentity	4	2	1	2	3	0.51476659343232112	0
+skentity	5	0	3	2	0	1	0
+skentity	8	0	7	6	0	1	1
+scale	1
+pxPerMeter	1024
+padding	8
+feature	s0	revolve	base	0	0	0	360	1	1	0	8	0	0	0.10000000000000001
+profile	s0_sketch	8
+feature	s1	revolve	union	0	0	0	360	1	1	0	16	0	0	0.10000000000000001
+profile	s1_sketch	8
+feature	s2	revolve	subtract	0	0	0	360	1	1	0	16	0	0	0.10000000000000001
+profile	s2_sketch	8

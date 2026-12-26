@@ -1,0 +1,14 @@
+ANVIL	2
+sketch	ring_sketch	3	0	6	
+skhidden	1
+skframe		0	0	0	1	0	0	0	-0	1
+skpoint	1	25	0
+skpoint	3	0	16
+skpoint	4	0	-16
+skentity	2	1	1	0	0	8	0
+skentity	5	0	4	3	0	1	1
+scale	0.001
+pxPerMeter	1024
+padding	8
+feature	ring	revolve	base	0	0	0	360	1	1	0	24	0	0	0.10000000000000001
+profile	ring_sketch	5

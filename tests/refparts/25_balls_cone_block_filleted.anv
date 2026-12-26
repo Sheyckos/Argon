@@ -1,0 +1,96 @@
+ANVIL	2
+material	Aluminium	0.82999999999999996	0.82999999999999996	0.82999999999999996	0	0.125	1	0	1.5
+facematerial	fillet4/revolve1/side/e5 | revolve2/side/e4	Aluminium
+facematerial	revolve1/side/e5	Aluminium
+facematerial	revolve2/side/e4	Aluminium
+sketch	sketch1	0	0	20	
+skhidden	1
+skpoint	1	-7.4441829713495332e-19	-1.8347946491101301e-19
+skpoint	6	-1.0102863986223199e-18	42.286260780295521
+skpoint	8	-1.0102872775017207e-18	-42.286260780295528
+skpoint	15	0	0
+skentity	5	2	1	8	6	42.286260780295528	0
+skentity	10	0	6	8	0	1	1
+skconstraint	11	2	10	0	0	0	
+skconstraint	13	7	8	10	0	0	
+skconstraint	14	7	6	10	0	0	
+skconstraint	16	10	15	0	0	0	
+skconstraint	17	0	1	15	0	0	
+skconstraint	19	7	1	10	0	0	
+skref	origin	15	0
+sketch	sketch3	3	0	13	
+skhidden	1
+skframe	plane:plane1	0	0	21.5	1	0	0	0	1	0
+skpoint	1	37	-2.187297414859516e-15
+skpoint	2	37	31.999999999999559
+skpoint	3	37	-31.999999999999567
+skpoint	10	0	0
+skentity	4	2	1	3	2	31.999999999999563	0
+skentity	5	0	2	3	0	1	1
+skconstraint	6	2	5	0	0	0	
+skconstraint	7	7	3	5	0	0	
+skconstraint	8	7	2	5	0	0	
+skconstraint	9	7	1	5	0	0	
+skconstraint	11	10	10	0	0	0	
+skconstraint	12	1	1	10	0	0	
+skref	origin	10	0
+sketch	sketch4	3	0	13	
+skhidden	1
+skframe	plane:plane3	0	0	0	0.70710678118654768	0.70710678118654735	0	-0	0	1
+skpoint	1	-25.054422595982615	21.92261977148479
+skpoint	2	-80	70
+skpoint	4	-11.911809881281584	36.942748588285966
+skpoint	6	-25.054422595982615	21.92261977148479
+skpoint	9	0	0
+skentity	3	0	1	2	0	1	1
+skentity	5	0	2	4	0	1	0
+skentity	7	0	4	6	0	1	0
+skconstraint	8	0	1	6	0	0	
+skconstraint	10	10	9	0	0	0	
+skconstraint	11	7	9	3	0	0	
+skconstraint	12	4	7	3	0	0	
+skref	origin	9	0
+sketch	sketch5	1	0	13	
+skhidden	1
+skpoint	1	-54	-59
+skpoint	2	-5	-59
+skpoint	3	-5	-9
+skpoint	4	-54	-9
+skentity	5	0	1	2	0	1	0
+skentity	6	0	2	3	0	1	0
+skentity	7	0	3	4	0	1	0
+skentity	8	0	4	1	0	1	0
+skconstraint	9	1	5	0	0	0	
+skconstraint	10	2	6	0	0	0	
+skconstraint	11	1	7	0	0	0	
+skconstraint	12	2	8	0	0	0	
+scale	0.001
+pxPerMeter	1024
+padding	8
+counter	extrude	1
+counter	fillet	4
+counter	plane	3
+counter	revolve	3
+counter	sketch	5
+feature	revolve1	revolve	base	0	0	0	360	1	1	0	15	1	0	0.10000000000000001
+profile	sketch1	10
+feature	plane1	plane	union	0	0	0	1	1	21.5	90	24	0	0	0.10000000000000001
+planeref	3	0	0	0	0
+feature	revolve2	revolve	union	0	0	0	360	1	1	0	15	1	0	0.10000000000000001
+profile	sketch3	5
+feature	fillet4	fillet	union	0	0	0	1	1	1	0	15	1	0	11.899999999999991
+segments	2
+edge	revolve1/side/e5	revolve2/side/e4
+feature	plane3	plane	union	0	0	0	1	1	0	90	24	0	0	0.10000000000000001
+planeref	3	1	0	0	0
+planeref	3	2	0	0	0
+feature	revolve3	revolve	union	0	0	0	360	1	1	0	24	0	0	0.10000000000000001
+profile	sketch4	3
+feature	extrude1	extrude	union	0	0	0	1	1	49	0	24	0	0	0.10000000000000001
+profile	sketch5	0
+feature	fillet2	fillet	union	0	0	0	1	1	1	0	24	0	0	5
+edge	extrude1/start	revolve1/side/e5
+edge	extrude1/side/e7	revolve1/side/e5
+edge	extrude1/side/e6	revolve1/side/e5
+edge	revolve1/side/e5	revolve2/side/e4
+edge	revolve1/side/e5	revolve3/side/e5

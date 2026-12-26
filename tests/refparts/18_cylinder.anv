@@ -1,0 +1,11 @@
+ANVIL	2
+sketch	cyl_sketch	3	0	3	
+skhidden	1
+skframe		0	0	0	1	0	0	0	1	0
+skpoint	1	0	0
+skentity	2	1	1	0	0	15	0
+scale	0.001
+pxPerMeter	1024
+padding	8
+feature	cyl	extrude	base	0	0	0	1	1	40	0	24	0	0	0.10000000000000001
+profile	cyl_sketch	0

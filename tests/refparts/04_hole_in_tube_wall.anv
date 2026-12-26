@@ -1,0 +1,25 @@
+ANVIL	2
+sketch	tube_sketch	3	0	3	
+skhidden	1
+skframe		0	0	0	1	0	0	0	1	0
+skpoint	1	0	0
+skentity	2	1	1	0	0	20	0
+sketch	bore_sketch	3	0	3	
+skhidden	1
+skframe		0	0	-1	1	0	0	0	1	0
+skpoint	1	0	0
+skentity	2	1	1	0	0	16	0
+sketch	hole_sketch	3	0	3	
+skhidden	1
+skframe		0	0	30	1	0	0	0	6.123233995736766e-17	1
+skpoint	1	0	0
+skentity	2	1	1	0	0	5	0
+scale	0.001
+pxPerMeter	1024
+padding	8
+feature	tube	extrude	base	0	0	0	1	1	60	0	24	0	0	0.10000000000000001
+profile	tube_sketch	0
+feature	bore	extrude	subtract	0	0	0	1	1	62	0	24	0	0	0.10000000000000001
+profile	bore_sketch	0
+feature	hole	extrude	subtract	0	0	0	1	1	30	0	24	0	0	0.10000000000000001
+profile	hole_sketch	0

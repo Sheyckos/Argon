@@ -1,0 +1,16 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<path d="M12 4.98022V19.0198M4.98022 12H19.0198" stroke-width="2" stroke-linecap="round" stroke="white" stroke-opacity="0.35"/>
+<use xlink:href="#stroke0_230_279" fill="url(#paint0_linear_230_279)"/>
+<mask id="stroke1_230_279" maskUnits="userSpaceOnUse" x="7.71863" y="7.7186" width="9" height="9" fill="black">
+<rect fill="white" x="7.71863" y="7.7186" width="9" height="9"/>
+<use xlink:href="#stroke0_230_279"/>
+</mask>
+<path d="M12 14.2814C13.2601 14.2814 14.2815 13.2601 14.2815 12C14.2815 10.74 13.2601 9.7186 12 9.7186C10.7401 9.7186 9.71863 10.74 9.71863 12C9.71863 13.2601 10.7401 14.2814 12 14.2814Z" stroke-width="4" stroke="#313131" stroke-opacity="0.68" mask="url(#stroke1_230_279)"/>
+<defs>
+<linearGradient id="paint0_linear_230_279" x1="10.7019" y1="10.1804" x2="12.7361" y2="14.7461" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CDCDCD"/>
+<stop offset="1" stop-color="#9A9A9A"/>
+</linearGradient>
+<path id="stroke0_230_279" d="M12 14.2814C13.2601 14.2814 14.2815 13.2601 14.2815 12C14.2815 10.74 13.2601 9.7186 12 9.7186C10.7401 9.7186 9.71863 10.74 9.71863 12C9.71863 13.2601 10.7401 14.2814 12 14.2814Z"/>
+</defs>
+</svg>

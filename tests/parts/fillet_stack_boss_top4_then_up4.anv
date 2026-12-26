@@ -1,0 +1,40 @@
+ANVIL	2
+sketch	E_sketch	3	0	14	
+skhidden	1
+skframe		0	0	0	1	0	0	0	1	0
+skpoint	1	0	0
+skpoint	2	40	0
+skpoint	3	40	30
+skpoint	4	0	30
+skentity	11	0	1	2	0	1	0
+skentity	12	0	2	3	0	1	0
+skentity	13	0	3	4	0	1	0
+skentity	14	0	4	1	0	1	0
+sketch	P_sketch	3	0	14	
+skhidden	1
+skframe		0	0	12	1	0	0	0	1	0
+skpoint	1	10	8
+skpoint	2	30	8
+skpoint	3	30	22
+skpoint	4	10	22
+skentity	11	0	1	2	0	1	0
+skentity	12	0	2	3	0	1	0
+skentity	13	0	3	4	0	1	0
+skentity	14	0	4	1	0	1	0
+scale	0.001
+pxPerMeter	1024
+padding	8
+feature	E	extrude	base	0	0	0	1	1	12	0	24	0	0	0.1
+profile	E_sketch	0
+feature	P	extrude	union	0	0	0	1	1	8	0	24	0	0	0.1
+profile	P_sketch	0
+feature	b1	fillet	union	0	0	0	1	1	1	0	24	0	0	4
+edge	P/end	P/side/e11
+edge	P/end	P/side/e12
+edge	P/end	P/side/e13
+edge	P/end	P/side/e14
+feature	b2	fillet	union	0	0	0	1	1	1	0	24	0	0	4
+edge	P/side/e11	P/side/e12
+edge	P/side/e12	P/side/e13
+edge	P/side/e13	P/side/e14
+edge	P/side/e11	P/side/e14

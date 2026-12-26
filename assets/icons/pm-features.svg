@@ -1,0 +1,50 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_149_13)">
+<mask id="stroke0_149_13" maskUnits="userSpaceOnUse" x="1.08566" y="0.617737" width="22" height="23" fill="black">
+<rect fill="white" x="1.08566" y="0.617737" width="22" height="23"/>
+<path d="M8.11991 3.54855C3.44176 6.35945 2.08582 9.71965 2.08566 12.705V18.884L7.72495 22.3823L12.2822 19.4228L16.8394 21.9472L21.9144 18.5258V12.8165L16.8394 9.9618L16.8395 5.03608L11.3333 1.61774L8.11991 3.54855Z"/>
+</mask>
+<path d="M8.11991 3.54855C3.44176 6.35945 2.08582 9.71965 2.08566 12.705V18.884L7.72495 22.3823L12.2822 19.4228L16.8394 21.9472L21.9144 18.5258V12.8165L16.8394 9.9618L16.8395 5.03608L11.3333 1.61774L8.11991 3.54855Z" stroke-width="1.8" stroke-linejoin="round" stroke="#626262" stroke-opacity="0.32" mask="url(#stroke0_149_13)"/>
+<path d="M16.8394 5.03602L9.25432 9.96185L6.92372 8.51742C5.33357 7.5319 5.34954 5.21305 6.95312 4.24952L11.3333 1.61768L16.8394 5.03602Z" fill="url(#paint0_linear_149_13)"/>
+<path d="M7.72495 22.3823L2.08566 18.884V12.705L7.2423 15.8034L7.72495 16.2033V22.3823Z" fill="url(#paint1_linear_149_13)"/>
+<path d="M16.8394 16.4633L7.72489 22.3823V10.9551L16.8394 5.03607V16.4633Z" fill="url(#paint2_linear_149_13)"/>
+<path d="M7.7249 16.2033C7.7249 13.1772 9.25432 9.96184 13.7042 7.06373L8.11985 3.54849C3.44172 6.35938 2.08561 9.67887 2.08561 12.7049L7.24226 15.8034L7.7249 16.2033Z" fill="url(#paint3_linear_149_13)"/>
+<path d="M7.72499 16.2033C7.72499 13.1772 9.25441 9.96189 13.7043 7.06378" stroke-width="0.4" stroke="white" stroke-opacity="0.51" style="mix-blend-mode:soft-light"/>
+<path d="M7.72495 16.2033V22.3823" stroke-width="0.3" stroke-linecap="round" stroke="white" stroke-opacity="0.42"/>
+<path d="M16.8394 5.03607L13.7042 7.06378" stroke-width="0.3" stroke-linecap="round" stroke="white" stroke-opacity="0.42"/>
+<path d="M16.8394 9.96179L21.9144 12.8164V18.5258L16.8394 21.9472L11.7645 19.0925V13.3832L16.8394 9.96179Z" fill="url(#paint4_linear_149_13)"/>
+<path d="M11.7645 13.3832L16.8394 16.2378L21.9144 12.8164L16.8394 9.96179L11.7645 13.3832Z" fill="#72BCF9"/>
+<path d="M16.8394 16.2378V21.9471L21.9143 18.5257V12.8164L16.8394 16.2378Z" fill="url(#paint5_linear_149_13)"/>
+<path d="M16.8394 16.2378V21.9471M16.8394 16.2378L21.9143 12.8164M16.8394 16.2378L11.7645 13.3831M11.7645 19.0924L16.8394 21.9471L21.9143 18.5257V12.8164L16.8394 9.96179" stroke-width="0.4" stroke-linejoin="round" stroke="#0049A9" stroke-opacity="0.21"/>
+<path d="M11.7645 13.3832L16.8394 16.2379M11.7645 19.0925V13.3832L16.8394 9.96179M16.8394 16.2379L21.9144 12.8165M16.8394 16.2379V21.9472" stroke-width="0.6" stroke-linejoin="round" stroke="#B8E1FF" stroke-opacity="0.27"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_149_13" x1="15.8344" y1="1.61768" x2="13.6276" y2="9.86866" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E6E6E6"/>
+<stop offset="1" stop-color="#C4C4C4"/>
+</linearGradient>
+<linearGradient id="paint1_linear_149_13" x1="7.72495" y1="12.705" x2="6.07345" y2="22.2427" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B0B0B0"/>
+<stop offset="1" stop-color="#7E7E7E"/>
+</linearGradient>
+<linearGradient id="paint2_linear_149_13" x1="15.6547" y1="5.79773" x2="14.3123" y2="22.3699" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D9D9D9"/>
+<stop offset="1" stop-color="#A8A8A8"/>
+</linearGradient>
+<linearGradient id="paint3_linear_149_13" x1="20.9314" y1="4.51829" x2="19.0124" y2="18.9569" gradientUnits="userSpaceOnUse">
+<stop stop-color="#AEE4FF"/>
+<stop offset="1" stop-color="#1E67AB"/>
+</linearGradient>
+<linearGradient id="paint4_linear_149_13" x1="16.0822" y1="12.3996" x2="16.0822" y2="24.3184" gradientUnits="userSpaceOnUse">
+<stop stop-color="#64A6E4"/>
+<stop offset="1" stop-color="#165EA2"/>
+</linearGradient>
+<linearGradient id="paint5_linear_149_13" x1="18.9983" y1="8.3131" x2="18.9983" y2="20.9333" gradientUnits="userSpaceOnUse">
+<stop stop-color="#64A6E4"/>
+<stop offset="1" stop-color="#165EA2"/>
+</linearGradient>
+<clipPath id="clip0_149_13">
+<rect width="24" height="24" fill="white" transform="matrix(-1 0 0 1 24 0)"/>
+</clipPath>
+</defs>
+</svg>

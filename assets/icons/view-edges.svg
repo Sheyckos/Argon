@@ -1,0 +1,20 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M3.95059 7.53309L11.6486 11.9355L20.0494 7.53308L12.5251 3.03571L3.95059 7.53309Z" fill="url(#view-edges-g0)"/>
+<path d="M3.95062 16.5619L11.6486 20.9643L11.6486 11.9355L3.95059 7.53309L3.95062 16.5619Z" fill="url(#view-edges-g1)"/>
+<path d="M20.0494 16.5619L11.6486 20.9643L11.6486 11.9355L20.0494 7.53308L20.0494 16.5619Z" fill="url(#view-edges-g2)"/>
+<path d="M3.95059 7.53309L11.6486 11.9355L20.0494 7.53308L12.5251 3.03571L3.95059 7.53309ZM3.95059 7.53309L3.95062 16.5619L11.6486 20.9643L20.0494 16.5619L20.0494 7.53308M11.6486 11.9355L11.6486 20.9643" stroke-width="1.1" stroke-linejoin="round" stroke="#141414"/>
+<defs>
+<linearGradient id="view-edges-g0" x1="3.95059" y1="3.13068" x2="5.90786" y2="12.036" gradientUnits="userSpaceOnUse">
+<stop stop-color="#AEE4FF"/>
+<stop offset="1" stop-color="#4CB3E6"/>
+</linearGradient>
+<linearGradient id="view-edges-g1" x1="3.95062" y1="8.02328" x2="4.82791" y2="20.872" gradientUnits="userSpaceOnUse">
+<stop stop-color="#69B5DD"/>
+<stop offset="1" stop-color="#255D7F"/>
+</linearGradient>
+<linearGradient id="view-edges-g2" x1="20.816" y1="7.04288" x2="19.7541" y2="20.8773" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4A93CF"/>
+<stop offset="1" stop-color="#1A5482"/>
+</linearGradient>
+</defs>
+</svg>

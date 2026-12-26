@@ -1,0 +1,285 @@
+ANVIL	2
+variable	H1	1800
+material	Material	0.494	0.494	0.494	1	0.312	1	0	1
+sketch	sketch1	0	0	17	
+skname	bottom point
+skhidden	1
+skafter	plane1
+skpoint	1	875.0000000000001	875
+skpoint	2	48.879377558401416	-1.6209097678881395e-17
+skpoint	3	-48.879377558401416	1.4493980539625073e-17
+skpoint	8	-2.2909577701656403e-18	-1801.2586737019542
+skpoint	9	-6.619311019886141e-18	1801.2586737019542
+skpoint	14	-8.062785341555639e-31	-8.57546914612183e-19
+skentity	6	0	2	3	0	1	1
+skentity	12	0	8	9	0	1	1
+skentity	16	0	14	1	0	1	1
+skconstraint	4	10	2	0	48.879377558401416	0	
+skconstraint	5	10	3	0	-48.879377558401416	0	
+skconstraint	7	17	1	6	1750	0	
+skconstraint	10	10	8	0	0	-1801.2586737019542	
+skconstraint	11	10	9	0	0	1801.2586737019542	
+skconstraint	13	17	1	12	1750	0	
+skconstraint	15	8	14	6	0	0	
+skdimpos	7	409.95790081902885	40.619988036240784
+skdimpos	13	26.355118101534458	457.0956211663813
+skconannot	7	1
+skconannot	13	1
+skcondiameter	7
+skcondiameter	13
+skref	refplane|1	0	6
+skref	refaxis|1	0	12
+sketch	sketch2	3	0	19	
+skname	top point
+skhidden	1
+skafter	plane2
+skframe	plane:plane2	0	0	14600	1	0	0	0	1	0
+skpoint	1	-9.44111512174367e-34	-2.8777190933710124e-21
+skpoint	3	900	875.0000000000001
+skpoint	6	257.14285714285705	250
+skpoint	8	-3000	0
+skpoint	9	3000	0
+skentity	5	0	1	3	0	1	1
+skentity	12	0	8	9	0	1	1
+skconstraint	2	10	1	0	-9.44111512174367e-34	-2.8777190933710124e-21	
+skconstraint	4	10	3	0	900	875.0000000000001	
+skconstraint	7	7	6	5	0	0	
+skconstraint	10	10	8	0	-3000	0	
+skconstraint	11	10	9	0	3000	0	
+skconstraint	13	17	6	12	500	0	
+skdimpos	13	936.9799191224033	-10.074143082363207
+skdimstyle	13	1	1	-1	-1	0	0	0
+skconannot	13	1
+skdimname	13	DTd
+skcondiameter	13
+skref	sketch|sketch1|16	0	5
+skref	refaxis|0	0	12
+sketch	sketch4	3	0	54	
+skname	profile
+skhidden	1
+skafter	plane3
+skframe	plane:plane3	257.14285714285705	250	14600	0	0.9990849855963874	0.04276904904094125	-0.9991073863736257	0.0018066724083348978	-0.042203867458703206
+skpoint	1	1.8190064982907653e-12	1.136827800102822e-16
+skpoint	2	1.8190008000453906e-12	9.088978514415903e-17
+skpoint	5	-119.99999999999818	1.250792509735642e-16
+skpoint	19	1.8190008000411885e-12	-120
+skpoint	34	1.8189894035458565e-12	0
+skentity	6	0	1	5	0	1	0
+skentity	22	0	19	2	0	1	0
+skconstraint	3	10	34	0	1.8189894035458565e-12	0	
+skconstraint	4	0	1	2	0	0	
+skconstraint	8	1	6	0	0	0	
+skconstraint	35	0	2	34	0	0	
+skconstraint	36	2	22	0	0	0	
+skconstraint	42	12	5	1	120	0	
+skconstraint	43	5	22	6	0	0	
+skdimpos	42	-14.149594229389017	58.838254630586064
+skref	skpoint|sketch1|1	34	0
+sketch	sketch3	0	0	14	
+skname	3D path
+skspace	1
+skafter	plane2
+skpoint	1	883.4485039945848	883.5461745609961	-199.6386377448676
+skpoint	5	257.14285714285705	250	14600
+skpoint	6	257.14285714285705	250	14600
+skpoint	10	875.0000000000001	875	7.84537797614694e-19
+skentity	9	0	1	5	0	1	0
+skconstraint	7	10	6	0	257.14285714285705	250	
+skconstraint	8	0	5	6	0	0	
+skconstraint	11	10	10	0	875.0000000000001	875	
+skconstraint	12	7	10	9	0	0	
+skconstraint	13	11	1	10	200	0	
+skdimpos	13	32.01419601577828	-308.97331029126065
+skdimstyle	13	1	1	1	0	0	-0.881668966865206	-333.22977623282907
+skconz	7	14600
+skref	skpoint|sketch2|6	6	0
+skref	skpoint|sketch1|1	10	0
+sketch	sketch6	1	0	98	
+skafter	mirror1
+skpoint	1	798.8258317025395	1680
+skpoint	2	798.8258317025442	1800
+skpoint	7	918.8258317025442	1799.9999999999927
+skpoint	17	0	0
+skpoint	70	257.142857142856	14594.867714115095
+skpoint	72	257.142857142856	14600.000000000007
+skpoint	87	883.4485039945848	-199.6386377448676
+skpoint	89	257.14285714285705	14600
+skentity	6	0	1	2	0	1	0
+skentity	8	0	2	7	0	1	0
+skentity	74	0	70	72	0	1	1
+skentity	91	0	87	89	0	1	1
+skconstraint	18	10	17	0	0	0	
+skconstraint	19	13	17	2	1800	0	
+skconstraint	57	4	6	8	0	0	
+skconstraint	71	10	70	0	257.142857142856	14594.867714115095	
+skconstraint	73	10	72	0	257.142857142856	14600.000000000007	
+skconstraint	75	3	74	6	0	0	
+skconstraint	88	10	87	0	883.4485039945848	-199.6386377448676	
+skconstraint	90	10	89	0	257.14285714285705	14600	
+skconstraint	92	7	2	91	0	0	
+skconstraint	94	11	1	2	120	0	
+skconstraint	97	5	8	6	0	0	
+skdimpos	19	1758.2650681721584	-113.19745274899503
+skdimpos	94	-18.441791275249898	82.26423769279722
+skref	origin	17	0
+skref	(open) | sweep1/side/e6	0	74
+skref	sketch|sketch3|9	0	91
+sketch	sketch7	1	0	68	
+skafter	extrude2
+skpoint	1	820.7436399217221	1800
+skpoint	2	603.7485452107318	6728.19970654748
+skpoint	3	745.8904109589057	3500
+skpoint	4	666.6340508806294	5300
+skpoint	5	591.7808219178129	7000
+skpoint	6	516.9275929549965	8700
+skpoint	7	442.0743639921799	10400
+skpoint	8	367.22113502936355	12100
+skpoint	9	292.367906066547	13800
+skpoint	25	820.7436399217221	1800
+skpoint	45	820.7436399217221	1800
+skpoint	47	826.022282736857	1680.1161565096024
+skentity	10	0	1	2	0	1	1
+skentity	49	0	45	47	0	1	1
+skconstraint	11	7	3	10	0	0	
+skconstraint	12	13	1	3	1700	0	
+skconstraint	13	7	4	10	0	0	
+skconstraint	14	7	5	10	0	0	
+skconstraint	15	7	6	10	0	0	
+skconstraint	16	7	7	10	0	0	
+skconstraint	17	7	8	10	0	0	
+skconstraint	18	7	9	10	0	0	
+skconstraint	19	13	8	9	1700	0	
+skconstraint	20	13	7	8	1700	0	
+skconstraint	21	13	6	7	1700	0	
+skconstraint	22	13	5	6	1700	0	
+skconstraint	23	13	4	5	1700	0	
+skconstraint	24	13	3	4	1800	0	
+skconstraint	26	10	25	0	820.7436399217221	1800	
+skconstraint	27	0	1	25	0	0	
+skconstraint	46	10	45	0	820.7436399217221	1800	
+skconstraint	48	10	47	0	826.022282736857	1680.1161565096024	
+skconstraint	50	16	10	49	0	0	
+skdimpos	12	2315.242607206793	71.3390976957453
+skdimpos	19	444.9567805014444	17.355272596258146
+skdimpos	20	772.1236585624448	104.1316524017002
+skdimpos	21	1128.8751487210504	17.355178150748543
+skdimpos	22	1428.5696176463396	17.355925387486423
+skdimpos	23	1731.2194758713645	52.06501894892244
+skdimpos	24	2104.7912307731704	104.13136086713348
+skref	skpoint|sketch6|2	25	0
+skref	sketch|sketch6|8	0	49
+scale	0.001
+hiddenplane	plane1
+hiddenplane	plane2
+hiddenplane	plane3
+defaultmaterial	Material
+color	dim:sketch1.d13	4281019391
+color	dim:sketch1.d7	4281019391
+color	dim:sketch2.d13	4281019391
+color	dim:sketch3.d13	4281282351
+color	dim:sketch6.d19	4294934861
+color	dim:sketch6.d32	4285361663
+color	plane:0	4280229749
+color	plane:1	4290032820
+color	plane:2	4286709625
+color	plane:plane1	4283864400
+color	plane:plane2	4289374890
+color	plane:plane3	4292335575
+planesize	0	-2006.9340069466364	1993.0659930533636	-1530.0000000000002	1469.9999999999998
+planesize	1	-2000	2000	-469.99999999999886	24930
+planesize	2	-2130	2170	-469.99999999999886	24930
+planesize	plane1	-1575.0000000000002	1625	-1124.9999999999998	1175
+planesize	plane2	-675	625	-425.00000000000017	474.99999999999983
+planesize	plane3	-575	1025	-725.0000000000001	575
+pxPerMeter	1024
+padding	8
+counter	curvepattern	1
+counter	deleteface	1
+counter	extrude	2
+counter	folder	2
+counter	linearpattern	1
+counter	mirror	1
+counter	plane	3
+counter	sketch	7
+counter	sketchpattern	2
+counter	splitline	1
+counter	sweep	1
+folder	folder1	path
+folder	folder2	base surface
+feature	plane1	plane	union	0	0	0	1	1	-150	90	24	0	0	0.1
+fname	Ground offset
+ffolder	folder1
+planeref	3	0	0	0	0
+feature	plane2	plane	union	0	0	0	1	1	14600	90	24	0	0	0.1
+fname	Beams top
+ffolder	folder1
+planeref	3	0	0	0	0
+feature	plane3	plane	union	0	0	0	1	1	0	90	24	0	0	0.1
+fname	Profile plane
+ffolder	folder2
+planeref	0	skpoint|sketch3|5	333.33333333333326	249.99999999999997	24000
+planeref	1	sketch|sketch3|9	0	0	0
+feature	sweep1	sweep	union	0	0	0	1	1	1	0	24	0	0	5
+ffolder	folder2
+sweeppath	sketch3
+surface	0
+profile	sketch4	0
+feature	mirror1	mirror	newbody	0	0	0	1	1	1	0	24	0	0	5
+patterntarget	sweep1
+planeref	3	1	0	0	0
+feature	extrude2	extrude	union	0	0	0	1	1	1800	0	24	0	0	0.1
+side2	1	0	1800	0	0	5
+surface	0
+profile	sketch6	0
+feature	sketchpattern2	sketchpattern	union	0	0	0	1	1	1	0	24	0	0	0.1
+patterntarget	extrude2
+planeref	0	skpoint|sketch6|2	837.7806928648097	0	1800
+profile	sketch7	0
+feature	splitline1	splitline	newbody	0	0	0	1	1	1	0	24	0	0	5
+splittarget	sketchpattern2/1/extrude2/side/e8
+splittarget	extrude2/side/e6
+splittarget	sketchpattern2/2/extrude2/side/e8
+splittarget	sketchpattern2/3/extrude2/side/e6
+splittarget	sketchpattern2/4/extrude2/side/e8
+splittarget	sketchpattern2/5/extrude2/side/e8
+splittarget	sketchpattern2/6/extrude2/side/e8
+splittarget	sketchpattern2/7/extrude2/side/e8
+splittool	mirror1/1/sweep1/side/e22
+splittool	sweep1/side/e22
+splittype	1
+splitway	2
+profile	sketch7	0
+feature	deleteface1	deleteface	newbody	0	0	0	1	1	1	0	24	0	0	5
+deleteroot	splitline1/extrude2/side/e8/s5
+deleteroot	splitline1/extrude2/side/e6/s3
+deleteroot	splitline1/extrude2/side/e8/s1
+deleteroot	splitline1/extrude2/side/e6/s1
+deleteroot	splitline1/sketchpattern2/1/extrude2/side/e6/s1
+deleteroot	splitline1/sketchpattern2/1/extrude2/side/e8/s1
+deleteroot	splitline1/sketchpattern2/1/extrude2/side/e8/s5
+deleteroot	splitline1/sketchpattern2/1/extrude2/side/e6/s3
+deleteroot	splitline1/sketchpattern2/2/extrude2/side/e6/s3
+deleteroot	splitline1/sketchpattern2/2/extrude2/side/e8/s5
+deleteroot	splitline1/sketchpattern2/3/extrude2/side/e6/s3
+deleteroot	splitline1/sketchpattern2/3/extrude2/side/e8/s5
+deleteroot	splitline1/sketchpattern2/3/extrude2/side/e6/s1
+deleteroot	splitline1/sketchpattern2/3/extrude2/side/e8/s1
+deleteroot	splitline1/sketchpattern2/2/extrude2/side/e6/s1
+deleteroot	splitline1/sketchpattern2/2/extrude2/side/e8/s1
+deleteroot	splitline1/sketchpattern2/4/extrude2/side/e6/s3
+deleteroot	splitline1/sketchpattern2/4/extrude2/side/e8/s5
+deleteroot	splitline1/sketchpattern2/4/extrude2/side/e6/s1
+deleteroot	splitline1/sketchpattern2/4/extrude2/side/e8/s1
+deleteroot	splitline1/sketchpattern2/5/extrude2/side/e6/s3
+deleteroot	splitline1/sketchpattern2/5/extrude2/side/e8/s5
+deleteroot	splitline1/sketchpattern2/5/extrude2/side/e6/s1
+deleteroot	splitline1/sketchpattern2/5/extrude2/side/e8/s1
+deleteroot	splitline1/sketchpattern2/6/extrude2/side/e8/s5
+deleteroot	splitline1/sketchpattern2/6/extrude2/side/e6/s3
+deleteroot	splitline1/sketchpattern2/7/extrude2/side/e6/s3
+deleteroot	splitline1/sketchpattern2/7/extrude2/side/e6/s1
+deleteroot	splitline1/sketchpattern2/7/extrude2/side/e8/s1
+deleteroot	splitline1/sketchpattern2/6/extrude2/side/e6/s1
+deleteroot	splitline1/sketchpattern2/6/extrude2/side/e8/s1
+deleteroot	splitline1/sketchpattern2/7/extrude2/side/e8/s5
+deletemode	0

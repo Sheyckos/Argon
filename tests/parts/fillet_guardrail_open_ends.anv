@@ -1,0 +1,597 @@
+ANVIL	2
+material	Material	1	1	1	0.06	0.385	1	0	1
+material	Rusted steel	0.42	0.22	0.12	0	0.88	0.30000001192092896	0	1.4500000476837158
+mgraph	75
+mnode	8	math	1090	84	2
+mvalue	8	B	0.15000000596046448	0.15000000596046448	0.15000000596046448
+mnode	9	math	1090	250	2
+mvalue	9	B	0.3499999940395355	0.3499999940395355	0.3499999940395355
+mnode	10	math	1090	416	2
+mvalue	10	B	0.5	0.5	0.5
+mnode	11	math	1330	84	0
+mnode	12	math	1570	84	0
+mnode	13	ramp	1810	84	0
+mstop	13	0.3700000047683716	0.029999999329447746	0.013000000268220901	0.008999999612569809
+mstop	13	0.44999998807907104	0.10000000149011612	0.03200000151991844	0.013000000268220901
+mstop	13	0.5199999809265137	0.2150000035762787	0.06599999964237213	0.017999999225139618
+mstop	13	0.5799999833106995	0.3799999952316284	0.125	0.02800000086426735
+mstop	13	0.6600000262260437	0.5600000023841858	0.23999999463558197	0.07000000029802322
+mnode	16	math	1330	250	2
+mvalue	16	B	0.800000011920929	0.800000011920929	0.800000011920929
+mnode	17	mixcolor	2050	84	1
+mvalue	17	B	0.38377466797828674	0.29321616888046265	0.32503700256347656
+mnode	21	math	1570	250	1
+mnode	23	mixcolor	2290	84	1
+mvalue	23	B	0.30000001192092896	0.2199999988079071	0.20000000298023224
+mnode	26	math	1090	992	2
+mvalue	26	B	0.800000011920929	0.800000011920929	0.800000011920929
+mnode	28	math	1330	748	0
+mnode	30	math	2290	276	1
+mnode	33	noise	2630	310	0
+mvalue	33	Detail	7	7	7
+mvalue	33	Distortion	0.4000000059604645	0.4000000059604645	0.4000000059604645
+mvalue	33	Roughness	0.5899999737739563	0.5899999737739563	0.5899999737739563
+mvalue	33	Scale	-0.00800000037997961	-0.00800000037997961	-0.00800000037997961
+mnode	39	maprange	3946.0771484375	230.92820739746094	0
+mvalue	39	From Max	1.399999976158142	1.399999976158142	1.399999976158142
+mvalue	39	From Min	1	1	1
+mvalue	39	To Max	0.6000000238418579	0.6000000238418579	0.6000000238418579
+mvalue	39	To Min	0.05000000074505806	0.05000000074505806	0.05000000074505806
+mnode	40	math	4426.07666015625	64.92820739746094	2
+mnode	41	mixcolor	4666.07666015625	64.92820739746094	0
+mvalue	41	B	0.5	0.20000000298023224	0.05999999865889549
+mnode	42	mixcolor	4906.07666015625	64.92820739746094	1
+mvalue	42	B	0.4000000059604645	0.33000001311302185	0.3199999928474426
+mnode	43	texcoord	5230	84	0
+mnode	44	separatexyz	5470	84	0
+mnode	45	math	5230	224	2
+mvalue	45	B	0.6000000238418579	0.6000000238418579	0.6000000238418579
+mnode	46	maprange	5710	84	0
+mvalue	46	From Max	1	1	1
+mvalue	46	From Min	0.3499999940395355	0.3499999940395355	0.3499999940395355
+mvalue	46	To Max	0.75	0.75	0.75
+mvalue	46	To Min	0	0	0
+mnode	47	math	5950	84	6
+mnode	48	noise	5230	390	0
+mvalue	48	Detail	6	6	6
+mvalue	48	Distortion	0.5	0.5	0.5
+mvalue	48	Roughness	0.6800000071525574	0.6800000071525574	0.6800000071525574
+mvalue	48	Scale	0.01600000075995922	0.01600000075995922	0.01600000075995922
+mnode	49	maprange	5470	276	0
+mvalue	49	From Max	0.6399999856948853	0.6399999856948853	0.6399999856948853
+mvalue	49	From Min	0.3799999952316284	0.3799999952316284	0.3799999952316284
+mvalue	49	To Max	1	1	1
+mvalue	49	To Min	0	0	0
+mnode	50	math	6190	84	2
+mnode	51	mixcolor	6430	84	0
+mvalue	51	B	0.25	0.19499999284744263	0.13500000536441803
+mnode	52	maprange	3937.7568359375	907.959716796875	0
+mvalue	52	From Max	1.600000023841858	1.600000023841858	1.600000023841858
+mvalue	52	From Min	0.800000011920929	0.800000011920929	0.800000011920929
+mvalue	52	To Max	0.7400000095367432	0.7400000095367432	0.7400000095367432
+mvalue	52	To Min	0.9700000286102295	0.9700000286102295	0.9700000286102295
+mnode	53	math	3937.7568359375	1151.959716796875	2
+mvalue	53	B	0.5	0.5	0.5
+mnode	55	math	3937.7568359375	1317.959716796875	2
+mvalue	55	A	9.800000190734863	9.800000190734863	9.800000190734863
+mnode	58	output	6980	0	0
+mnode	36	mixcolor	3592.896484375	71.79328155517578	0
+mvalue	36	B	0.1801442950963974	0.17343904078006744	0.1541522592306137
+mnode	19	separatergb	1090	826	0
+mnode	25	math	1330	582	2
+mvalue	25	B	0.44999998807907104	0.44999998807907104	0.44999998807907104
+mnode	20	math	1332.33251953125	416	2
+mvalue	20	B	0.36000001430511475	0.36000001430511475	0.36000001430511475
+mnode	29	math	1570.7393798828125	419.186279296875	0
+mnode	24	math	2050	276	2
+mvalue	24	B	0.6000000238418579	0.6000000238418579	0.6000000238418579
+mnode	22	maprange	1809.612060546875	368.0303955078125	0
+mvalue	22	From Max	2.870000123977661	2.870000123977661	2.870000123977661
+mvalue	22	From Min	-0.3999999761581421	-0.3999999761581421	-0.3999999761581421
+mvalue	22	To Max	4.900000095367432	4.900000095367432	4.900000095367432
+mvalue	22	To Min	3.725290298461914e-09	3.725290298461914e-09	3.725290298461914e-09
+mnode	15	maprange	1090	582	0
+mvalue	15	From Max	-19.950000762939453	-19.950000762939453	-19.950000762939453
+mvalue	15	From Min	-0.3300000727176666	-0.3300000727176666	-0.3300000727176666
+mvalue	15	To Max	0.9999997615814209	0.9999997615814209	0.9999997615814209
+mvalue	15	To Min	0.8000001907348633	0.8000001907348633	0.8000001907348633
+mnode	54	math	4183.982421875	1147.799560546875	0
+mnode	66	ramp	4708.4892578125	908.8763427734375	0
+mstop	66	0.7849999666213989	0.23882801830768585	0.23882801830768585	0.23882801830768585
+mstop	66	0.9800000190734863	0.11129941791296005	0.11129941791296005	0.11129941791296005
+mstop	66	0.5	0.011881335638463497	0.011881335638463497	0.011881335638463497
+mstop	66	1	0	0	0
+mnode	56	bump	4950.3798828125	917.4534912109375	0
+mvalue	56	Strength	1	1	1
+mnode	67	mixcolor	4457.97998046875	909.30029296875	0
+mvalue	67	Fac	0.5099999904632568	0.5099999904632568	0.5099999904632568
+mnode	65	mixcolor	3608.00634765625	246.9447021484375	0
+mvalue	65	B	1	1	1
+mnode	68	maprange	4187.5458984375	903.4556884765625	0
+mvalue	68	From Max	1.8999992609024048	1.8999992609024048	1.8999992609024048
+mvalue	68	From Min	0.10000000894069672	0.10000000894069672	0.10000000894069672
+mvalue	68	To Max	0.35000166296958923	0.35000166296958923	0.35000166296958923
+mvalue	68	To Min	0	0	0
+mnode	69	maprange	5981.52392578125	-231.2605438232422	0
+mvalue	69	From Max	1	1	1
+mvalue	69	From Min	7.450580596923828e-09	7.450580596923828e-09	7.450580596923828e-09
+mvalue	69	To Max	1	1	1
+mvalue	69	To Min	0	0	0
+mnode	57	principled	6740	0	0
+mvalue	57	Metallic	0	0	0
+mvalue	57	Specular	0.30000001192092896	0.30000001192092896	0.30000001192092896
+mnode	37	math	3946.0771484375	64.92820739746094	2
+mvalue	37	A	24	24	24
+mnode	38	edge	4182.861328125	67.07182312011719	0
+mnode	31	noise	2630	66	0
+mvalue	31	Detail	0	0	0
+mvalue	31	Distortion	0	0	0
+mvalue	31	Roughness	0.20000000298023224	0.20000000298023224	0.20000000298023224
+mvalue	31	Scale	0.004000000189989805	0.004000000189989805	0.004000000189989805
+mnode	32	maprange	2870	66	0
+mvalue	32	From Max	0.5699999928474426	0.5699999928474426	0.5699999928474426
+mvalue	32	From Min	0	0	0
+mvalue	32	To Max	0.019999999552965164	0.019999999552965164	0.019999999552965164
+mvalue	32	To Min	-0.1599999964237213	-0.1599999964237213	-0.1599999964237213
+mnode	34	math	3110	66	0
+mnode	35	maprange	3350	66	0
+mvalue	35	From Max	0.8119998574256897	0.8119998574256897	0.8119998574256897
+mvalue	35	From Min	0.5550000071525574	0.5550000071525574	0.5550000071525574
+mvalue	35	To Max	2.8499999046325684	2.8499999046325684	2.8499999046325684
+mvalue	35	To Min	0	0	0
+mnode	73	ramp	6478.29150390625	-288.04351806640625	0
+mstop	73	0.05000000074505806	0.3111805319786072	0.3111805319786072	0.3111805319786072
+mstop	73	0.21500051021575928	0.25084027647972107	0.25084027647972107	0.25084027647972107
+mstop	73	0.5999999642372131	0.15728072822093964	0.15728072822093964	0.15728072822093964
+mstop	73	1	0.4936162233352661	0.4936162233352661	0.4936162233352661
+mnode	74	ramp	6222.21923828125	-236.18753051757812	0
+mstop	74	0.019999999552965164	0.0004925038665533066	0.0004925038665533066	0.0004925038665533066
+mstop	74	0.48000025749206543	1	1	1
+mstop	74	0.1499999612569809	0.5604991912841797	0.5604991912841797	0.5604991912841797
+mstop	74	0.05000000074505806	0.023103557527065277	0.023103557527065277	0.023103557527065277
+mnode	27	math	1090	1158	2
+mvalue	27	B	1.5	1.5	1.5
+mnode	1	value	-180	80	0
+mvalue	1	Value	1	1	1
+mnode	3	texcoord	-180	200	0
+mnode	2	math	80	80	3
+mvalue	2	A	1.0000001192092896	1.0000001192092896	1.0000001192092896
+mnode	4	vectormath	320	80	4
+mnode	5	noise	840	80	0
+mvalue	5	Detail	5	5	5
+mvalue	5	Distortion	0.6000000238418579	0.6000000238418579	0.6000000238418579
+mvalue	5	Roughness	0.44999998807907104	0.44999998807907104	0.44999998807907104
+mvalue	5	Scale	0.006500000134110451	0.006500000134110451	0.006500000134110451
+mnode	6	noise	840	320	0
+mvalue	6	Detail	6	6	6
+mvalue	6	Distortion	0.6000000238418579	0.6000000238418579	0.6000000238418579
+mvalue	6	Roughness	0.6299999952316284	0.6299999952316284	0.6299999952316284
+mvalue	6	Scale	0.054999999701976776	0.054999999701976776	0.054999999701976776
+mnode	7	noise	840	560	0
+mvalue	7	Detail	3	3	3
+mvalue	7	Distortion	0	0	0
+mvalue	7	Roughness	0.574999988079071	0.574999988079071	0.574999988079071
+mvalue	7	Scale	0.5	0.5	0.5
+mnode	18	voronoi	820	1100	0
+mvalue	18	Randomness	1	1	1
+mvalue	18	Scale	-0.2800000011920929	-0.2800000011920929	-0.2800000011920929
+mnode	14	noise	820	840	0
+mvalue	14	Detail	0	0	0
+mvalue	14	Distortion	0.800000011920929	0.800000011920929	0.800000011920929
+mvalue	14	Roughness	0	0	0
+mvalue	14	Scale	0.022000007331371307	0.022000007331371307	0.022000007331371307
+mlink	1	Value	2	B
+mlink	3	Object	4	A
+mlink	2	Value	4	Scale
+mlink	4	Vector	5	Vector
+mlink	4	Vector	6	Vector
+mlink	4	Vector	7	Vector
+mlink	7	Fac	8	A
+mlink	6	Fac	9	A
+mlink	5	Fac	10	A
+mlink	10	Value	11	A
+mlink	9	Value	11	B
+mlink	11	Value	12	A
+mlink	8	Value	12	B
+mlink	12	Value	13	Fac
+mlink	4	Vector	14	Vector
+mlink	14	Fac	15	Value
+mlink	15	Result	16	A
+mlink	16	Value	17	Fac
+mlink	13	Color	17	A
+mlink	4	Vector	18	Vector
+mlink	18	Color	19	Color
+mlink	19	R	20	A
+mlink	20	Value	21	A
+mlink	18	Distance	21	B
+mlink	21	Value	22	Value
+mlink	22	Result	23	Fac
+mlink	17	Color	23	A
+mlink	22	Result	24	A
+mlink	15	Result	25	A
+mlink	7	Fac	26	A
+mlink	6	Fac	27	A
+mlink	27	Value	28	A
+mlink	26	Value	28	B
+mlink	28	Value	29	A
+mlink	25	Value	29	B
+mlink	29	Value	30	A
+mlink	24	Value	30	B
+mlink	4	Vector	31	Vector
+mlink	31	Fac	32	Value
+mlink	4	Vector	33	Vector
+mlink	33	Fac	34	A
+mlink	32	Result	34	B
+mlink	34	Value	35	Value
+mlink	35	Result	36	Fac
+mlink	23	Color	36	A
+mlink	1	Value	37	B
+mlink	37	Value	38	Radius
+mlink	30	Value	39	Value
+mlink	38	Convex	40	A
+mlink	39	Result	40	B
+mlink	40	Value	41	Fac
+mlink	36	Color	41	A
+mlink	38	Concave	42	Fac
+mlink	41	Color	42	A
+mlink	43	Normal	44	Vector
+mlink	38	Concave	45	A
+mlink	44	Z	46	Value
+mlink	46	Result	47	A
+mlink	45	Value	47	B
+mlink	4	Vector	48	Vector
+mlink	48	Fac	49	Value
+mlink	47	Value	50	A
+mlink	49	Result	50	B
+mlink	50	Value	51	Fac
+mlink	42	Color	51	A
+mlink	30	Value	52	Value
+mlink	35	Result	53	A
+mlink	30	Value	54	A
+mlink	53	Value	54	B
+mlink	1	Value	55	B
+mlink	55	Value	56	Distance
+mlink	56	Normal	57	Normal
+mlink	57	BSDF	58	Surface
+mlink	35	Result	65	Fac
+mlink	23	Color	65	A
+mlink	67	Color	66	Fac
+mlink	66	Color	56	Height
+mlink	51	Color	57	Base Color
+mlink	65	Color	68	Value
+mlink	68	Result	67	A
+mlink	54	Value	67	B
+mlink	65	Color	69	Value
+mlink	69	Result	73	Fac
+mlink	73	Color	57	Roughness
+mlink	69	Result	74	Fac
+mlink	74	Color	57	Metallic
+mframe	59	-220	0	740	320	42952	Size	Scales everything below. 1 is real size, in mm.
+mframe	60	820	0	1700	1300	3590748	Rust	Three sizes of mottling make one tone, from near black to bright orange.\nDarker crusts of old rust stand proud of it, and small pits go in.
+mframe	61	2600	0	1210	560	16757838	Last remains of metal	...Surviving spots
+mframe	62	3916.0771484375	-1.0717946290969849	1210	482	9804287	Edges	Rubbed to fresher, brighter rust outside, dark in inside corners.
+mframe	63	3901.559326171875	611.238037109375	1274.723876953125	846.5606689453125	13008120	Surface	Matte all over, rough to the touch.
+mframe	64	5200	0	1450	640	16744576	Dust	Pale dirt settled on faces that look up, and in inside corners.\nMap Range's To Max is how much.
+facematerial	extrude2/side/e7	Material
+facematerial	fillet4/sweep1/side/e128 | sweep1/side/e18	Material
+facematerial	fillet4/sweep1/side/e144 | sweep1/side/e145	Material
+facematerial	fillet7/sweep2/side/e128 | sweep2/side/e149	Material
+facematerial	fillet7/sweep2/side/e144 | sweep2/side/e148	Material
+facematerial	fillet8/sweep2/side/e128 | sweep2/side/e134	Material
+facematerial	fillet8/sweep2/side/e134 | sweep2/side/e144	Material
+facematerial	fillet9/new1	Material
+facematerial	fillet9/new10	Material
+facematerial	fillet9/new11	Material
+facematerial	fillet9/new2	Material
+facematerial	fillet9/new3	Material
+facematerial	fillet9/new4	Material
+facematerial	fillet9/new5	Material
+facematerial	fillet9/new6	Material
+facematerial	fillet9/splitline7/splitline6/extrude2/side/e7/s2/s1 | splitline9/sweep2/side/e134/s1	Material
+facematerial	splitline6/extrude2/side/e7/s1	Material
+facematerial	splitline6/extrude2/side/e7/s2	Material
+facematerial	splitline7/splitline6/extrude2/side/e7/s2/s1	Material
+facematerial	splitline7/splitline6/extrude2/side/e7/s2/s2	Material
+facematerial	splitline7/splitline6/extrude2/side/e7/s2/s3	Material
+facematerial	splitline9/fillet7/sweep2/side/e128 | sweep2/side/e149	Material
+facematerial	splitline9/fillet7/sweep2/side/e128 | sweep2/side/e149/s1	Material
+facematerial	splitline9/fillet7/sweep2/side/e144 | sweep2/side/e148	Material
+facematerial	splitline9/fillet7/sweep2/side/e144 | sweep2/side/e148/s1	Material
+facematerial	splitline9/fillet8/sweep2/side/e128 | sweep2/side/e134	Material
+facematerial	splitline9/fillet8/sweep2/side/e128 | sweep2/side/e134/s1	Material
+facematerial	splitline9/fillet8/sweep2/side/e134 | sweep2/side/e144	Material
+facematerial	splitline9/fillet8/sweep2/side/e134 | sweep2/side/e144/s1	Material
+facematerial	splitline9/sweep2/side/e128	Material
+facematerial	splitline9/sweep2/side/e128/s1	Material
+facematerial	splitline9/sweep2/side/e134	Material
+facematerial	splitline9/sweep2/side/e134/s1	Material
+facematerial	splitline9/sweep2/side/e144	Material
+facematerial	splitline9/sweep2/side/e144/s1	Material
+facematerial	splitline9/sweep2/side/e148	Material
+facematerial	splitline9/sweep2/side/e148/s1	Material
+facematerial	splitline9/sweep2/side/e149	Material
+facematerial	splitline9/sweep2/side/e149/s1	Material
+facematerial	sweep1/side/e128	Material
+facematerial	sweep1/side/e134	Material
+facematerial	sweep1/side/e144	Material
+facematerial	sweep1/side/e145	Material
+facematerial	sweep1/side/e146	Material
+facematerial	sweep1/side/e18	Material
+facematerial	sweep1/side/e20	Material
+facematerial	sweep2/side/e128	Material
+facematerial	sweep2/side/e134	Material
+facematerial	sweep2/side/e144	Material
+facematerial	sweep2/side/e148	Material
+facematerial	sweep2/side/e149	Material
+sketch	sketch2	2	0	166	
+skhidden	1
+skafter	^
+skpoint	15	96.00000000000001	91.00000000000001
+skpoint	19	-31.10340877648634	170.00000000000003
+skpoint	59	81	91.6864359608093
+skpoint	62	-229.7637806751814	0
+skpoint	63	229.7637806751814	0
+skpoint	111	0	0
+skpoint	113	-5.4762200849512993e-17	5.506361781411444e-19
+skpoint	117	-1.2321748734943063e-16	22.000000000000004
+skpoint	133	-9.582731210106112e-17	-22
+skpoint	140	-1.8102954908330398e-16	-22.000000000000004
+skpoint	141	96.00000000000001	-91.00000000000001
+skpoint	143	-31.103408776486344	-170
+skentity	66	0	62	63	0	1	1
+skentity	128	0	117	15	0	1	0
+skentity	134	0	133	117	0	1	0
+skentity	144	0	140	141	0	1	0
+skentity	148	0	141	143	0	1	0
+skentity	149	0	15	19	0	1	0
+skconstraint	64	10	62	0	-229.7637806751814	0	
+skconstraint	65	10	63	0	229.7637806751814	0	
+skconstraint	78	20	0	0	0	0	
+skconstraint	112	10	111	0	0	0	
+skconstraint	115	0	111	113	0	0	
+skconstraint	135	8	111	134	0	0	
+skconstraint	136	2	134	0	0	0	
+skconstraint	137	11	133	117	44	0	
+skconstraint	138	17	15	134	96	0	
+skconstraint	139	17	15	66	182	0	
+skconstraint	150	13	143	19	340	0	
+skdimpos	137	51.07376353021895	0.2178174857462902
+skdimpos	138	5.178161884498607	143.331670237821
+skdimpos	139	19.675780626220657	-2.9820602113737253
+skdimstyle	139	1	-1	-1	-1	0	0	0
+skdimpos	150	179.9225259161008	-65.5023830794717
+skconaxis	78	66
+skconpair	78	10	80	0
+skconpair	78	15	81	0
+skconpair	78	59	83	0
+skconpair	78	128	144	0
+skconpair	78	19	143	0
+skcondiameter	139
+skref	refaxis|1	0	66
+skref	origin	111	0
+sketch	sketch5	0	0	39	
+skhidden	1
+skafter	^
+skpoint	1	3.355132131058151e-25	1.398283709863073e-16
+skpoint	2	0	-5.476220084951299e-17
+skpoint	5	-50	4.1978027747126045e-16
+skpoint	8	-143.9134383373265	8.587058631429679e-13
+skpoint	9	-389.705578289253	-248.13956858382812
+skpoint	12	-309.4640519704187	8.587544932102939e-13
+skpoint	32	0	-554.3995886319635
+skpoint	33	0	554.3995886319635
+skentity	6	0	1	5	0	1	0
+skentity	10	4	5	9	0	1	0
+skentity	36	0	32	33	0	1	1
+skconstraint	3	10	2	0	0	-5.476220084951299e-17	
+skconstraint	4	0	1	2	0	0	
+skconstraint	7	1	6	0	0	0	
+skconstraint	15	6	6	10	0	0	
+skconstraint	16	11	5	1	50	0	
+skconstraint	17	1	8	12	0	0	
+skconstraint	34	10	32	0	0	-554.3995886319635	
+skconstraint	35	10	33	0	0	554.3995886319635	
+skconstraint	37	17	12	36	309.4640519704187	0	
+skconstraint	38	17	9	36	389.705578289253	0	
+skdimpos	16	-4.575399618006639	119.4298244429508
+skdimpos	37	-5.29066165805753	205.19366207969318
+skdimpos	38	119.91642807110621	-64.43573169844453
+skref	skpoint|sketch2|113	2	0
+skref	refaxis|1	0	36
+skcontrol	10	8,12
+sketch	sketch6	0	0	55	
+skafter	sweep2
+skpoint	4	-161.11223881227056	-40.94415752968769
+skpoint	5	-237.97411656905163	-59.76809422251818
+skpoint	6	-495.26464973851427	-243.77642350160482
+skpoint	9	-392.1963950658042	-76.16679009031115
+skpoint	17	-50.00000000000027	-31.103408776486326
+skpoint	19	-65.57328915134556	-31.0874294216538
+skpoint	21	-96.73945120361621	-31.210753929370085
+skpoint	23	-143.31165658550012	-35.96972509960898
+skpoint	25	-188.72238639102102	-47.705793603950745
+skpoint	27	-231.10157358733179	-67.98162141387566
+skpoint	29	-268.2880843000556	-96.68717399830453
+skpoint	31	-299.280443169673	-131.88747674684507
+skpoint	33	-324.4390034469525	-171.38975997066896
+skpoint	35	-344.6139760659498	-213.60792815706134
+skpoint	37	-355.31870652815394	-242.8906704785017
+skpoint	39	-360.11105124933516	-257.7096264102355
+skentity	7	4	4	6	0	1	0
+skentity	41	5	17	39	0	1	1
+skconstraint	18	10	17	0	-50.00000000000027	-31.103408776486326	
+skconstraint	20	10	19	0	-65.57328915134556	-31.0874294216538	
+skconstraint	22	10	21	0	-96.73945120361621	-31.210753929370085	
+skconstraint	24	10	23	0	-143.31165658550012	-35.96972509960898	
+skconstraint	26	10	25	0	-188.72238639102102	-47.705793603950745	
+skconstraint	28	10	27	0	-231.10157358733179	-67.98162141387566	
+skconstraint	30	10	29	0	-268.2880843000556	-96.68717399830453	
+skconstraint	32	10	31	0	-299.280443169673	-131.88747674684507	
+skconstraint	34	10	33	0	-324.4390034469525	-171.38975997066896	
+skconstraint	36	10	35	0	-344.6139760659498	-213.60792815706134	
+skconstraint	38	10	37	0	-355.31870652815394	-242.8906704785017	
+skconstraint	40	10	39	0	-360.11105124933516	-257.7096264102355	
+skconstraint	43	6	41	7	0	0	
+skconstraint	46	7	4	41	0	0	
+skconstraint	49	11	5	4	79.13336113747505	0	
+skdimpos	49	-8.72354853917966	23.04656252930027
+skref	(open) | sweep2/side/e148	0	41
+skcontrol	7	5,9
+skcontrol	41	19,21,23,25,27,29,31,33,35,37
+sketch	sketch7	1	0	480	
+skafter	deleteface1
+skpoint	299	-50	109.93603532270453
+skpoint	301	-50	170.00000000000003
+skpoint	308	-161.11223881227056	-170.00000011885558
+skpoint	309	-217.96504876123365	-170.00000011885558
+skpoint	313	-317.4872214977741	-208.0366397910651
+skpoint	322	-493	0
+skpoint	324	-493	-112.26062328712405
+skpoint	328	-475.76261813046983	-173.5940932567283
+skpoint	338	-161.11223881227056	170.00000011885558
+skpoint	340	-217.96504876123365	170.00000011885558
+skpoint	341	-317.4872214977741	208.0366397910651
+skpoint	343	-493	112.26062328712403
+skpoint	344	-475.76261813046983	173.5940932567283
+skpoint	361	-722.8913312941862	0
+skpoint	362	722.8913312941862	0
+skpoint	382	0	0
+skpoint	416	-161.11223881227056	0
+skpoint	425	-421.48733181412973	239.94956180262494
+skpoint	426	-455.94365319227603	223.42199375702435
+skpoint	427	-429.755217063882	213.00558663965674
+skpoint	432	-421.48733181412973	-239.94956180262494
+skpoint	433	-455.94365319227603	-223.42199375702435
+skpoint	434	-429.755217063882	-213.00558663965674
+skentity	303	0	299	301	0	1	1
+skentity	311	4	308	432	0	1	0
+skentity	326	4	322	433	0	1	0
+skentity	345	4	338	425	0	1	0
+skentity	347	4	322	426	0	1	0
+skentity	365	0	361	362	0	1	1
+skentity	428	2	427	425	426	28.183962178617108	0
+skentity	435	2	434	433	432	28.183962178617108	0
+skconstraint	300	10	299	0	-50	109.93603532270453	
+skconstraint	302	10	301	0	-50	170.00000000000003	
+skconstraint	305	7	304	303	0	0	
+skconstraint	307	7	306	303	0	0	
+skconstraint	360	2	343	322	0	0	
+skconstraint	363	10	361	0	-722.8913312941862	0	
+skconstraint	364	10	362	0	722.8913312941862	0	
+skconstraint	366	20	0	0	0	0	
+skconstraint	383	10	382	0	0	0	
+skconstraint	384	1	322	382	0	0	
+skconstraint	395	12	322	382	493	0	
+skconstraint	417	10	416	0	-161.11223881227056	0	
+skconstraint	418	2	416	338	0	0	
+skconstraint	429	6	345	428	0	0	
+skconstraint	430	6	347	428	0	0	
+skconstraint	431	14	428	0	28.183962178617108	0	
+skconstraint	436	6	311	435	0	0	
+skconstraint	437	6	326	435	0	0	
+skconstraint	438	5	435	428	0	0	
+skconstraint	439	13	308	338	340.00000023771116	0	
+skconstraint	450	1	340	338	0	0	
+skdimpos	395	2.0565054346039915	275.07276280241564
+skdimpos	439	254.36224294270778	-59.2553239829046
+skconaxis	366	365
+skconpair	366	343	324	0
+skconpair	366	341	313	0
+skconpair	366	340	309	0
+skconpair	366	339	310	0
+skconpair	366	344	328	0
+skconpair	366	338	308	0
+skconpair	366	427	434	0
+skref	sweep2/side/e149 | sweep2/side/e149	0	303
+skref	refaxis|0	0	365
+skref	origin	382	0
+skref	skpoint|sketch6|4	416	0
+skcontrol	311	309,313
+skcontrol	326	324,328
+skcontrol	345	340,341
+skcontrol	347	343,344
+scale	0.001
+defaultmaterial	Material
+color	plane:0	4294967295
+color	plane:1	4285792063
+color	plane:2	4279589887
+color	sketch:sketch6	4290479095
+color	sketch:sketch7	4294938197
+pxPerMeter	1024
+padding	8
+counter	axis	1
+counter	deleteface	5
+counter	extrude	3
+counter	fillet	12
+counter	folder	1
+counter	knit	1
+counter	plane	2
+counter	sketch	7
+counter	splitline	10
+counter	sweep	2
+feature	sweep2	sweep	base	0	0	0	1	1	1	0	32	1	0	5
+fmaterial	Material
+sweeppath	sketch5
+surface	0
+profile	sketch2	0
+feature	extrude2	extrude	newbody	0	0	0	1	1	510	0	24	0	0	0.1
+extrudeend	4
+surface	0
+profile	sketch6	0
+feature	fillet7	fillet	union	0	0	0	1	1	1	0	30	0	0	24
+segments	2
+edge	sweep2/side/e144	sweep2/side/e148
+edge	sweep2/side/e128	sweep2/side/e149
+feature	fillet8	fillet	union	0	0	0	1	1	1	0	24	0	0	24
+bakeonly	1
+edge	sweep2/side/e134	sweep2/side/e144
+edge	sweep2/side/e128	sweep2/side/e134
+feature	splitline6	splitline	newbody	0	0	0	1	1	1	0	24	0	0	5
+splittarget	extrude2/side/e7
+splittool	sweep2/side/e149
+splittype	1
+splitway	2
+feature	splitline7	splitline	newbody	0	0	0	1	1	1	0	24	0	0	5
+splittarget	splitline6/extrude2/side/e7/s2
+splitway	2
+profile	sketch7	0
+feature	splitline9	splitline	newbody	0	0	0	1	1	1	0	24	0	0	5
+splittarget	sweep2/side/e149
+splitway	2
+profile	sketch6	0
+feature	deleteface4	deleteface	newbody	0	0	0	1	1	1	0	24	0	0	5
+deleteroot	splitline7/splitline6/extrude2/side/e7/s2/s2
+deleteroot	splitline9/sweep2/side/e149/s2
+deleteroot	splitline9/fillet7/sweep2/side/e128 | sweep2/side/e149/s2
+deleteroot	splitline9/sweep2/side/e128/s2
+deleteroot	splitline9/fillet8/sweep2/side/e128 | sweep2/side/e134/s2
+deleteroot	splitline9/fillet8/sweep2/side/e134 | sweep2/side/e144/s2
+deleteroot	splitline9/sweep2/side/e134/s2
+deleteroot	splitline9/sweep2/side/e144/s2
+deleteroot	splitline9/fillet7/sweep2/side/e144 | sweep2/side/e148/s2
+deleteroot	splitline9/sweep2/side/e148/s2
+deleteroot	splitline6/extrude2/side/e7/s1
+deletemode	0
+feature	knit1	knit	newbody	0	0	0	1	1	1	0	24	0	0	0.1
+surfaceface	splitline9/sweep2/side/e149/s1
+surfaceface	splitline9/fillet7/sweep2/side/e128 | sweep2/side/e149/s1
+surfaceface	splitline9/sweep2/side/e149
+surfaceface	splitline9/fillet7/sweep2/side/e128 | sweep2/side/e149
+surfaceface	splitline9/sweep2/side/e128
+surfaceface	splitline9/sweep2/side/e128/s1
+surfaceface	splitline9/fillet8/sweep2/side/e128 | sweep2/side/e134/s1
+surfaceface	splitline9/fillet8/sweep2/side/e128 | sweep2/side/e134
+surfaceface	splitline9/sweep2/side/e134
+surfaceface	splitline9/sweep2/side/e134/s1
+surfaceface	splitline9/fillet8/sweep2/side/e134 | sweep2/side/e144/s1
+surfaceface	splitline9/fillet8/sweep2/side/e134 | sweep2/side/e144
+surfaceface	splitline9/sweep2/side/e144
+surfaceface	splitline9/sweep2/side/e144/s1
+surfaceface	splitline9/fillet7/sweep2/side/e144 | sweep2/side/e148/s1
+surfaceface	splitline9/fillet7/sweep2/side/e144 | sweep2/side/e148
+surfaceface	splitline9/sweep2/side/e148
+surfaceface	splitline9/sweep2/side/e148/s1
+surfaceface	splitline7/splitline6/extrude2/side/e7/s2/s1
+surfaceopts	0	1	0.45549999999999996	1	0	0
+feature	fillet12	fillet	union	0	0	0	1	1	1	0	24	0	0	36.50000000000017
+edge	splitline7/splitline6/extrude2/side/e7/s2/s1	splitline9/sweep2/side/e149/s1

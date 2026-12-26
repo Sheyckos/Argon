@@ -1,0 +1,206 @@
+ANVIL	2
+material	Worn painted metal	0.33	0.42	0.36	0	0.5	1	0	1.4500000476837158
+mgraph	23
+mnode	1	texcoord	0	290	0
+mnode	2	edge	240	0	0
+mvalue	2	Radius	10	10	10
+mnode	3	noise	240	290	0
+mvalue	3	Detail	6	6	6
+mvalue	3	Roughness	0.6499999761581421	0.6499999761581421	0.6499999761581421
+mvalue	3	Scale	0.11999999731779099	0.11999999731779099	0.11999999731779099
+mnode	4	noise	240	580	0
+mvalue	4	Detail	6	6	6
+mvalue	4	Roughness	0.6000000238418579	0.6000000238418579	0.6000000238418579
+mvalue	4	Scale	0.009999999776482582	0.009999999776482582	0.009999999776482582
+mnode	5	noise	240	870	0
+mvalue	5	Detail	3	3	3
+mvalue	5	Scale	0.05999999865889549	0.05999999865889549	0.05999999865889549
+mnode	6	math	480	0	0
+mnode	7	maprange	720	0	0
+mvalue	7	From Max	0.7599999904632568	0.7599999904632568	0.7599999904632568
+mvalue	7	From Min	0.6600000262260437	0.6600000262260437	0.6600000262260437
+mnode	8	maprange	480	290	0
+mvalue	8	From Max	0.699999988079071	0.699999988079071	0.699999988079071
+mvalue	8	From Min	0.20000000298023224	0.20000000298023224	0.20000000298023224
+mnode	9	maprange	480	580	0
+mvalue	9	From Max	0.699999988079071	0.699999988079071	0.699999988079071
+mvalue	9	From Min	0.5799999833106995	0.5799999833106995	0.5799999833106995
+mnode	10	math	720	290	6
+mnode	11	ramp	720	580	0
+mstop	11	0.30000001192092896	0.10000000149011612	0.029999999329447746	0.009999999776482582
+mstop	11	0.699999988079071	0.30000001192092896	0.10000000149011612	0.02500000037252903
+mnode	12	ramp	720	870	0
+mstop	12	0.3499999940395355	0.44999998807907104	0.41999998688697815	0.3799999952316284
+mstop	12	0.75	1	1	1
+mnode	13	math	960	870	1
+mnode	14	math	960	290	1
+mnode	15	mixcolor	960	0	0
+mvalue	15	A	0.08699999749660492	0.14800000190734863	0.10599999874830246
+mvalue	15	B	0.6200000047683716	0.6200000047683716	0.6399999856948853
+mnode	16	mixcolor	1200	0	0
+mnode	17	mixcolor	1440	0	1
+mvalue	17	Fac	1	1	1
+mnode	18	mixcolor	960	580	0
+mvalue	18	A	0.5	0.5	0.5
+mvalue	18	B	0.2199999988079071	0.2199999988079071	0.2199999988079071
+mnode	19	mixcolor	1200	580	0
+mvalue	19	B	0.8999999761581421	0.8999999761581421	0.8999999761581421
+mnode	20	bump	1200	870	0
+mvalue	20	Distance	0.10000000149011612	0.10000000149011612	0.10000000149011612
+mnode	21	principled	1680	0	0
+mnode	22	output	1920	0	0
+mlink	1	Object	3	Vector
+mlink	2	Convex	6	A
+mlink	3	Fac	6	B
+mlink	6	Value	7	Value
+mlink	1	Object	4	Vector
+mlink	4	Fac	9	Value
+mlink	2	Concave	8	Value
+mlink	9	Result	10	A
+mlink	8	Result	10	B
+mlink	1	Object	5	Vector
+mlink	5	Fac	11	Fac
+mlink	5	Fac	12	Fac
+mlink	7	Result	15	Fac
+mlink	15	Color	16	A
+mlink	10	Value	16	Fac
+mlink	11	Color	16	B
+mlink	16	Color	17	A
+mlink	12	Color	17	B
+mlink	17	Color	21	Base Color
+mlink	7	Result	14	A
+mlink	10	Value	14	B
+mlink	14	Value	21	Metallic
+mlink	7	Result	18	Fac
+mlink	18	Color	19	A
+mlink	10	Value	19	Fac
+mlink	19	Color	21	Roughness
+mlink	10	Value	13	A
+mlink	7	Result	13	B
+mlink	13	Value	20	Height
+mlink	20	Normal	21	Normal
+mlink	21	BSDF	22	Surface
+facematerial	sweep1/end	Worn painted metal
+facematerial	sweep1/side/e12	Worn painted metal
+facematerial	sweep1/side/e15	Worn painted metal
+facematerial	sweep1/side/e18	Worn painted metal
+facematerial	sweep1/side/e21	Worn painted metal
+facematerial	sweep1/side/e24	Worn painted metal
+facematerial	sweep1/side/e26	Worn painted metal
+facematerial	sweep1/side/e6	Worn painted metal
+facematerial	sweep1/side/e9	Worn painted metal
+facematerial	sweep1/start	Worn painted metal
+sketch	sketch1	1	0	27	
+skname	path1
+skhidden	1
+skafter	^
+skpoint	1	750	3.414660860925206e-16
+skpoint	2	750	2500
+skpoint	5	-750	2500
+skpoint	8	-750	3.415005944116995e-16
+skpoint	11	0	0
+skpoint	14	0	-105.42611977374922
+skpoint	15	0	105.42611977374922
+skpoint	22	1.657572311805803	1750.0018316996457
+skentity	3	0	1	2	0	1	0
+skentity	6	0	2	5	0	1	0
+skentity	9	0	5	8	0	1	0
+skentity	18	0	14	15	0	1	1
+skentity	23	0	2	22	0	1	1
+skentity	24	0	5	22	0	1	1
+skconstraint	4	2	3	0	0	0	
+skconstraint	7	1	6	0	0	0	
+skconstraint	10	2	9	0	0	0	
+skconstraint	12	10	11	0	0	0	
+skconstraint	13	1	1	11	0	0	
+skconstraint	16	10	14	0	0	-105.42611977374922	
+skconstraint	17	10	15	0	0	105.42611977374922	
+skconstraint	19	20	0	0	0	0	
+skconstraint	20	13	1	2	2500	0	
+skconstraint	21	12	5	2	1500	0	
+skconstraint	26	15	23	24	90	0	
+skdimpos	20	392.9391444773439	30.137453405227916
+skdimpos	21	-45.71834929790075	401.5943761220251
+skdimpos	26	-27.41968798386656	269.5892811411022
+skconaxis	19	18
+skconpair	19	1	8	0
+skconrays	26	3
+skref	origin	11	0
+skref	refaxis|2	0	18
+sketch	sketch2	0	0	1245	
+skname	profile1
+skhidden	1
+skafter	^
+skpoint	1	750	-8.526514184669126e-24
+skpoint	5	750	-24.999999999999996
+skpoint	8	841.5229818382174	-24.999999999999996
+skpoint	11	841.5229818382174	-35.5
+skpoint	14	866.1343353245232	-35.5
+skpoint	17	866.1343353245232	-50
+skpoint	20	926	-50
+skpoint	23	926	-1.2789770301912056e-23
+skpoint	51	749.2312531746462	75.54200161732194
+skentity	6	0	1	5	0	1	0
+skentity	9	0	5	8	0	1	0
+skentity	12	0	8	11	0	1	0
+skentity	15	0	11	14	0	1	0
+skentity	18	0	14	17	0	1	0
+skentity	21	0	17	20	0	1	0
+skentity	24	0	20	23	0	1	0
+skentity	26	0	23	1	0	1	0
+skconstraint	7	2	6	0	0	0	
+skconstraint	10	1	9	0	0	0	
+skconstraint	13	2	12	0	0	0	
+skconstraint	16	1	15	0	0	0	
+skconstraint	19	2	18	0	0	0	
+skconstraint	22	1	21	0	0	0	
+skconstraint	25	2	24	0	0	0	
+skconstraint	27	1	26	0	0	0	
+skconstraint	28	11	1	23	176	0	
+skconstraint	29	11	20	23	50	0	
+skconstraint	30	17	23	9	25	0	
+skconstraint	41	13	11	8	10.5	0	
+skconstraint	49	17	8	6	91.52298183821745	0	
+skconstraint	50	11	11	14	24.611353486305802	0	
+skdimpos	28	3.8106154708468694	68.552200377947
+skdimpos	29	65.25997765048487	2.7662016035160164
+skdimpos	30	-234.82834390995868	45.70240390335592
+skdimpos	41	-126.4631368728825	-49.849689736808884
+skdimpos	49	-1.875207566842164	-85.84419246642177
+skdimpos	50	34.93413626046981	-75.25132611846463
+skdimstyle	29	1	1	-1	-1	0	0	0
+skdimstyle	30	-1	2	-1	-1	1	0	0
+skdimstyle	41	-1	2	-1	-1	1	0	0
+skdimstyle	50	-1	-1	-1	-1	1	0	0
+skdimtol	29	-1	0.1	0.1	-1	-1	1
+skconannot	28	1
+skconannot	29	2
+skconannot	30	1
+skconannot	41	1
+skconannot	49	1
+skconannot	50	1
+scale	0.001
+color	sketch:sketch2	4282160127
+planesize	0	-1200.0000000000002	1200.0000000000002	-400	400
+planesize	1	-1200.0000000000002	1200.0000000000002	-0	3100
+planesize	2	-400	400	-0	3100
+planesize	plane2	600.0000000000001	1600	-400	400
+pxPerMeter	1024
+padding	8
+counter	axis	1
+counter	chamfer	3
+counter	plane	2
+counter	sketch	3
+counter	sweep	1
+feature	sweep1	sweep	base	0	0	0	1	1	1	0	24	0	0	5
+fname	Frame
+fmaterial	Worn painted metal
+sweeppath	sketch1
+profile	sketch2	0
+feature	plane2	plane	union	0	0	0	1	1	0	90	24	0	0	0.1
+fname	intersection1
+planeref	0	skpoint|sketch1|22	1.657572311805803	0	1750.0018316996457
+planeref	1	sketch|sketch1|23	0	0	0
+feature	chamfer3	chamfer	union	0	0	0	1	1	1	0	24	0	0	5
+edge	sweep1/side/e6	sweep1/side/e9
+edge	sweep1/side/e21	sweep1/side/e24

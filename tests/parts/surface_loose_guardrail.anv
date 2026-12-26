@@ -1,0 +1,284 @@
+ANVIL	2
+sketch	sketch2	2	0	166	
+skhidden	1
+skafter	^
+skpoint	15	96.00000000000001	91.00000000000001
+skpoint	19	-31.10340877648634	170.00000000000003
+skpoint	59	81	91.6864359608093
+skpoint	62	-229.7637806751814	0
+skpoint	63	229.7637806751814	0
+skpoint	111	0	0
+skpoint	113	-5.4762200849512993e-17	5.506361781411444e-19
+skpoint	117	-1.2321748734943063e-16	22.000000000000004
+skpoint	133	-9.582731210106112e-17	-22
+skpoint	140	-1.8102954908330398e-16	-22.000000000000004
+skpoint	141	96.00000000000001	-91.00000000000001
+skpoint	143	-31.103408776486344	-170
+skentity	66	0	62	63	0	1	1
+skentity	128	0	117	15	0	1	0
+skentity	134	0	133	117	0	1	0
+skentity	144	0	140	141	0	1	0
+skentity	148	0	141	143	0	1	0
+skentity	149	0	15	19	0	1	0
+skconstraint	64	10	62	0	-229.7637806751814	0	
+skconstraint	65	10	63	0	229.7637806751814	0	
+skconstraint	78	20	0	0	0	0	
+skconstraint	112	10	111	0	0	0	
+skconstraint	115	0	111	113	0	0	
+skconstraint	135	8	111	134	0	0	
+skconstraint	136	2	134	0	0	0	
+skconstraint	137	11	133	117	44	0	
+skconstraint	138	17	15	134	96	0	
+skconstraint	139	17	15	66	182	0	
+skconstraint	150	13	143	19	340	0	
+skdimpos	137	51.07376353021895	0.2178174857462902
+skdimpos	138	5.178161884498607	143.331670237821
+skdimpos	139	19.675780626220657	-2.9820602113737253
+skdimstyle	139	1	-1	-1	-1	0	0	0
+skdimpos	150	179.9225259161008	-65.5023830794717
+skconaxis	78	66
+skconpair	78	10	80	0
+skconpair	78	15	81	0
+skconpair	78	59	83	0
+skconpair	78	128	144	0
+skconpair	78	19	143	0
+skcondiameter	139
+skref	refaxis|1	0	66
+skref	origin	111	0
+sketch	sketch5	0	0	39	
+skhidden	1
+skafter	^
+skpoint	1	3.355132131058151e-25	1.398283709863073e-16
+skpoint	2	0	-5.476220084951299e-17
+skpoint	5	-50	4.1978027747126045e-16
+skpoint	8	-143.9134383373265	8.587058631429679e-13
+skpoint	9	-389.705578289253	-248.13956858382812
+skpoint	12	-309.4640519704187	8.587544932102939e-13
+skpoint	32	0	-554.3995886319635
+skpoint	33	0	554.3995886319635
+skentity	6	0	1	5	0	1	0
+skentity	10	4	5	9	0	1	0
+skentity	36	0	32	33	0	1	1
+skconstraint	3	10	2	0	0	-5.476220084951299e-17	
+skconstraint	4	0	1	2	0	0	
+skconstraint	7	1	6	0	0	0	
+skconstraint	15	6	6	10	0	0	
+skconstraint	16	11	5	1	50	0	
+skconstraint	17	1	8	12	0	0	
+skconstraint	34	10	32	0	0	-554.3995886319635	
+skconstraint	35	10	33	0	0	554.3995886319635	
+skconstraint	37	17	12	36	309.4640519704187	0	
+skconstraint	38	17	9	36	389.705578289253	0	
+skdimpos	16	-4.575399618006639	119.4298244429508
+skdimpos	37	-5.29066165805753	205.19366207969318
+skdimpos	38	119.91642807110621	-64.43573169844453
+skref	skpoint|sketch2|113	2	0
+skref	refaxis|1	0	36
+skcontrol	10	8,12
+sketch	sketch6	0	0	55	
+skafter	sweep2
+skpoint	4	-161.11223881227056	-40.94415752968769
+skpoint	5	-237.97411656905163	-59.76809422251818
+skpoint	6	-495.26464973851427	-243.77642350160482
+skpoint	9	-392.1963950658042	-76.16679009031115
+skpoint	17	-50.00000000000026	-31.103408776486326
+skpoint	19	-65.5732891513456	-31.08742942165378
+skpoint	21	-96.73945120361608	-31.21075392937008
+skpoint	23	-143.31165658550023	-35.969725099609015
+skpoint	25	-188.72238639102085	-47.70579360395074
+skpoint	27	-231.101573587332	-67.98162141387566
+skpoint	29	-268.28808430005523	-96.68717399830446
+skpoint	31	-299.2804431696736	-131.8874767468449
+skpoint	33	-324.4390034469517	-171.38975997066896
+skpoint	35	-344.6139760659504	-213.60792815706122
+skpoint	37	-355.31870652815377	-242.8906704785018
+skpoint	39	-360.11105124933516	-257.7096264102355
+skentity	7	4	4	6	0	1	0
+skentity	41	5	17	39	0	1	1
+skconstraint	18	10	17	0	-50.00000000000026	-31.103408776486326	
+skconstraint	20	10	19	0	-65.5732891513456	-31.08742942165378	
+skconstraint	22	10	21	0	-96.73945120361608	-31.21075392937008	
+skconstraint	24	10	23	0	-143.31165658550023	-35.969725099609015	
+skconstraint	26	10	25	0	-188.72238639102085	-47.70579360395074	
+skconstraint	28	10	27	0	-231.101573587332	-67.98162141387566	
+skconstraint	30	10	29	0	-268.28808430005523	-96.68717399830446	
+skconstraint	32	10	31	0	-299.2804431696736	-131.8874767468449	
+skconstraint	34	10	33	0	-324.4390034469517	-171.38975997066896	
+skconstraint	36	10	35	0	-344.6139760659504	-213.60792815706122	
+skconstraint	38	10	37	0	-355.31870652815377	-242.8906704785018	
+skconstraint	40	10	39	0	-360.11105124933516	-257.7096264102355	
+skconstraint	43	6	41	7	0	0	
+skconstraint	46	7	4	41	0	0	
+skconstraint	49	11	5	4	79.13336113747505	0	
+skdimpos	49	-8.72354853917966	23.04656252930027
+skref	(open) | sweep2/side/e148	0	41
+skcontrol	7	5,9
+skcontrol	41	19,21,23,25,27,29,31,33,35,37
+sketch	sketch7	1	0	480	
+skafter	deleteface1
+skpoint	299	-50	110.0938356170604
+skpoint	301	-50	170.00000000000003
+skpoint	308	-161.11223881227056	-170.00000011885558
+skpoint	309	-217.96504876123365	-170.00000011885558
+skpoint	313	-317.4872214977741	-208.0366397910651
+skpoint	322	-493	0
+skpoint	324	-493	-112.26062328712405
+skpoint	328	-475.76261813046983	-173.5940932567283
+skpoint	338	-161.11223881227056	170.00000011885558
+skpoint	340	-217.96504876123365	170.00000011885558
+skpoint	341	-317.4872214977741	208.0366397910651
+skpoint	343	-493	112.26062328712403
+skpoint	344	-475.76261813046983	173.5940932567283
+skpoint	361	-722.8913312941862	0
+skpoint	362	722.8913312941862	0
+skpoint	382	0	0
+skpoint	416	-161.11223881227056	0
+skpoint	425	-421.48733181412973	239.94956180262494
+skpoint	426	-455.94365319227603	223.42199375702435
+skpoint	427	-429.755217063882	213.00558663965674
+skpoint	432	-421.48733181412973	-239.94956180262494
+skpoint	433	-455.94365319227603	-223.42199375702435
+skpoint	434	-429.755217063882	-213.00558663965674
+skentity	303	0	299	301	0	1	1
+skentity	311	4	308	432	0	1	0
+skentity	326	4	322	433	0	1	0
+skentity	345	4	338	425	0	1	0
+skentity	347	4	322	426	0	1	0
+skentity	365	0	361	362	0	1	1
+skentity	428	2	427	425	426	28.183962178617108	0
+skentity	435	2	434	433	432	28.183962178617108	0
+skconstraint	300	10	299	0	-50	110.0938356170604	
+skconstraint	302	10	301	0	-50	170.00000000000003	
+skconstraint	305	7	304	303	0	0	
+skconstraint	307	7	306	303	0	0	
+skconstraint	360	2	343	322	0	0	
+skconstraint	363	10	361	0	-722.8913312941862	0	
+skconstraint	364	10	362	0	722.8913312941862	0	
+skconstraint	366	20	0	0	0	0	
+skconstraint	383	10	382	0	0	0	
+skconstraint	384	1	322	382	0	0	
+skconstraint	395	12	322	382	493	0	
+skconstraint	417	10	416	0	-161.11223881227056	0	
+skconstraint	418	2	416	338	0	0	
+skconstraint	429	6	345	428	0	0	
+skconstraint	430	6	347	428	0	0	
+skconstraint	431	14	428	0	28.183962178617108	0	
+skconstraint	436	6	311	435	0	0	
+skconstraint	437	6	326	435	0	0	
+skconstraint	438	5	435	428	0	0	
+skconstraint	439	13	308	338	340.00000023771116	0	
+skconstraint	450	1	340	338	0	0	
+skdimpos	395	2.0565054346039915	275.07276280241564
+skdimpos	439	254.36224294270778	-59.2553239829046
+skconaxis	366	365
+skconpair	366	343	324	0
+skconpair	366	341	313	0
+skconpair	366	340	309	0
+skconpair	366	339	310	0
+skconpair	366	344	328	0
+skconpair	366	338	308	0
+skconpair	366	427	434	0
+skref	sweep2/side/e149 | sweep2/side/e149	0	303
+skref	refaxis|0	0	365
+skref	origin	382	0
+skref	skpoint|sketch6|4	416	0
+skcontrol	311	309,313
+skcontrol	326	324,328
+skcontrol	345	340,341
+skcontrol	347	343,344
+scale	0.001
+color	plane:0	4294967295
+color	plane:1	4285792063
+color	plane:2	4279589887
+color	sketch:sketch6	4290479095
+color	sketch:sketch7	4294938197
+pxPerMeter	1024
+padding	8
+counter	axis	1
+counter	deleteface	5
+counter	extrude	3
+counter	fillet	12
+counter	folder	1
+counter	knit	1
+counter	plane	2
+counter	sketch	7
+counter	splitline	10
+counter	sweep	2
+feature	sweep2	sweep	base	0	0	0	1	1	1	0	32	1	0	5
+sweeppath	sketch5
+surface	0
+profile	sketch2	0
+feature	extrude2	extrude	newbody	0	0	0	1	1	510	0	24	0	0	0.1
+extrudeend	4
+surface	0
+profile	sketch6	0
+feature	fillet7	fillet	union	0	0	0	1	1	1	0	30	0	0	24.2
+segments	2
+edge	sweep2/side/e144	sweep2/side/e148
+edge	sweep2/side/e128	sweep2/side/e149
+feature	fillet8	fillet	union	0	0	0	1	1	1	0	24	0	0	24.1
+bakeonly	1
+edge	sweep2/side/e134	sweep2/side/e144
+edge	sweep2/side/e128	sweep2/side/e134
+feature	splitline6	splitline	newbody	0	0	0	1	1	1	0	24	0	0	5
+splittarget	extrude2/side/e7
+splittool	sweep2/side/e149
+splittype	1
+splitway	2
+feature	splitline7	splitline	newbody	0	0	0	1	1	1	0	24	0	0	5
+splittarget	splitline6/extrude2/side/e7/s2
+splitway	2
+profile	sketch7	0
+feature	splitline9	splitline	newbody	0	0	0	1	1	1	0	24	0	0	5
+splittarget	sweep2/side/e149
+splitway	2
+profile	sketch6	0
+feature	deleteface4	deleteface	newbody	0	0	0	1	1	1	0	24	0	0	5
+deleteroot	splitline7/splitline6/extrude2/side/e7/s2/s2
+deleteroot	splitline9/sweep2/side/e149/s2
+deleteroot	splitline9/fillet7/sweep2/side/e128 | sweep2/side/e149/s2
+deleteroot	splitline9/sweep2/side/e128/s2
+deleteroot	splitline9/fillet8/sweep2/side/e128 | sweep2/side/e134/s2
+deleteroot	splitline9/fillet8/sweep2/side/e134 | sweep2/side/e144/s2
+deleteroot	splitline9/sweep2/side/e134/s2
+deleteroot	splitline9/sweep2/side/e144/s2
+deleteroot	splitline9/fillet7/sweep2/side/e144 | sweep2/side/e148/s2
+deleteroot	splitline9/sweep2/side/e148/s2
+deleteroot	splitline6/extrude2/side/e7/s1
+deletemode	0
+feature	knit1	knit	newbody	0	0	0	1	1	1	0	24	0	0	0.1
+surfaceface	splitline9/sweep2/side/e149/s1
+surfaceface	splitline9/fillet7/sweep2/side/e128 | sweep2/side/e149/s1
+surfaceface	splitline9/sweep2/side/e149
+surfaceface	splitline9/fillet7/sweep2/side/e128 | sweep2/side/e149
+surfaceface	splitline9/sweep2/side/e128
+surfaceface	splitline9/sweep2/side/e128/s1
+surfaceface	splitline9/fillet8/sweep2/side/e128 | sweep2/side/e134/s1
+surfaceface	splitline9/fillet8/sweep2/side/e128 | sweep2/side/e134
+surfaceface	splitline9/sweep2/side/e134
+surfaceface	splitline9/sweep2/side/e134/s1
+surfaceface	splitline9/fillet8/sweep2/side/e134 | sweep2/side/e144/s1
+surfaceface	splitline9/fillet8/sweep2/side/e134 | sweep2/side/e144
+surfaceface	splitline9/sweep2/side/e144
+surfaceface	splitline9/sweep2/side/e144/s1
+surfaceface	splitline9/fillet7/sweep2/side/e144 | sweep2/side/e148/s1
+surfaceface	splitline9/fillet7/sweep2/side/e144 | sweep2/side/e148
+surfaceface	splitline9/sweep2/side/e148
+surfaceface	splitline9/sweep2/side/e148/s1
+surfaceface	splitline7/splitline6/extrude2/side/e7/s2/s1
+surfaceopts	0	1	0.45549999999999996	1	0	0
+feature	fillet12	fillet	union	0	0	0	1	1	1	0	24	0	0	35.9
+blendopts	2	0	0	0.1	0.1	45	0.5	0.1	0	1	0	0	0
+blendface1	splitline9/sweep2/side/e148/s1
+blendface1	splitline9/fillet7/sweep2/side/e144 | sweep2/side/e148/s1
+blendface1	splitline9/sweep2/side/e144/s1
+blendface1	splitline9/fillet8/sweep2/side/e134 | sweep2/side/e144/s1
+blendface1	splitline9/sweep2/side/e134/s1
+blendface1	splitline9/fillet8/sweep2/side/e128 | sweep2/side/e134/s1
+blendface1	splitline9/sweep2/side/e128/s1
+blendface1	splitline9/fillet7/sweep2/side/e128 | sweep2/side/e149/s1
+blendface1	splitline9/sweep2/side/e149/s1
+blendface1	splitline9/sweep2/side/e149
+blendface1	splitline9/sweep2/side/e148
+blendface2	splitline7/splitline6/extrude2/side/e7/s2/s1
+edge	splitline7/splitline6/extrude2/side/e7/s2/s1	splitline9/sweep2/side/e149/s1

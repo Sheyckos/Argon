@@ -1,0 +1,8 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialGradient id="ball" cx="0.36" cy="0.32" r="0.75"><stop stop-color="#E6F1FC"/><stop offset="0.45" stop-color="#6FA9E2"/><stop offset="1" stop-color="#1F5C99"/></radialGradient>
+</defs>
+<ellipse cx="12" cy="20.5" rx="7" ry="1.6" fill="#919191" fill-opacity="0.55"/>
+<circle cx="12" cy="11" r="8" fill="url(#ball)"/>
+<circle cx="9" cy="7.8" r="1.6" fill="#FFFFFF"/>
+</svg>

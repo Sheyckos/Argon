@@ -1,0 +1,296 @@
+ANVIL	2
+material	Steel	0.56000000000000005	0.57499999999999996	0.57999999999999996	1	0.439	0.5	0	1.5
+material	Gunmetal	0.40200000000000002	0.40200000000000002	0.40200000000000002	1	0.54200000000000004	0	0	1.5
+material	Copper	0.95499999999999996	0.63800000000000001	0.53800000000000003	1	0.75600000000000001	0.5	0	1.5
+material	Glass	0.94999999999999996	0.96999999999999997	1	0	0.627	0.5	1	1.746
+material	Material	0.40000000000000002	0.69999999999999996	0.91000000000000003	0	0.503	1	0	1
+facematerial	chamfer1/revolve2/side/e23 | revolve2/side/e24	Steel
+facematerial	chamfer1/revolve2/side/e93 | revolve2/side/e96/s1	Gunmetal
+facematerial	extrude1/side/e5	Gunmetal
+facematerial	extrude1/side/e6	Gunmetal
+facematerial	extrude1/side/e7	Gunmetal
+facematerial	extrude1/side/e8	Gunmetal
+facematerial	extrude1/start	Gunmetal
+facematerial	extrude2/side/e11/s1	Gunmetal
+facematerial	extrude2/side/e20/s1	Gunmetal
+facematerial	extrude2/side/e33/s1	Gunmetal
+facematerial	extrude2/side/e36/s1	Gunmetal
+facematerial	extrude2/side/e9/s1	Gunmetal
+facematerial	extrude3/end	Glass
+facematerial	extrude3/side/e2	Glass
+facematerial	extrude3/start	Glass
+facematerial	revolve1/side/e3	Material
+facematerial	revolve2/side/e23	Steel
+facematerial	revolve2/side/e23/s1	Copper
+facematerial	revolve2/side/e24	Copper
+facematerial	revolve2/side/e40	Copper
+facematerial	revolve2/side/e93	Gunmetal
+facematerial	revolve2/side/e96/s1	Gunmetal
+facematerial	revolve2/side/e98	Gunmetal
+facematerial	revolve4/end	Glass
+facematerial	revolve4/side/e36	Glass
+facematerial	revolve4/start	Glass
+facematerial	sweep2/side/e5	Steel
+sketch	sketch1	2	0	36	
+skhidden	1
+skpoint	1	-61.875272985141365	25.539838586431351
+skpoint	2	238.12472701485862	25.539838586431351
+skpoint	5	238.12472701485862	20.539838586431351
+skpoint	8	-61.875272985141365	20.539838586431351
+skpoint	11	-61.875272985141365	25.539838586431351
+skentity	3	0	1	2	0	1	0
+skentity	6	0	2	5	0	1	0
+skentity	9	0	5	8	0	1	0
+skentity	12	0	8	11	0	1	0
+skconstraint	4	1	3	0	0	0	
+skconstraint	7	2	6	0	0	0	
+skconstraint	10	1	9	0	0	0	
+skconstraint	14	2	12	0	0	0	
+skconstraint	24	17	5	3	5	0	
+skconstraint	33	0	1	11	0	0	
+skconstraint	34	11	1	2	300	0	
+skconstraint	35	5	9	3	0	0	
+skdimpos	24	11.014326284335823	25.792745116373201
+skdimpos	34	2.157291856528218	102.76739175077626
+sketch	sketch2	2	0	121	
+skhidden	1
+skpoint	1	238.12472701485862	25.539838586431351
+skpoint	4	238.12472701485862	-5.5601044554261041e-94
+skpoint	19	226.12472701485862	28.539838586431351
+skpoint	20	244.12472701485862	28.539838586431351
+skpoint	21	244.12472701485862	-6.4705842085863474e-94
+skpoint	36	226.12472701485862	25.539838586431351
+skpoint	39	226.12472701485862	28.539838586431351
+skpoint	46	238.12472701485862	25.539838586431351
+skpoint	52	0	0
+skpoint	78	-45.875272985141365	25.539838586431351
+skpoint	87	-61.875272985141365	-5.5584871282674397e-94
+skpoint	89	-70.875272985141365	-6.467966767460311e-94
+skpoint	92	-70.875272985141365	28.539838586431351
+skpoint	95	-45.875272985141365	28.539838586431351
+skpoint	105	-61.875272985141365	-25.539838586431351
+skpoint	107	-61.875272985141365	25.539838586431351
+skpoint	110	-61.875272985141365	25.539838586431351
+skentity	8	0	4	1	0	1	0
+skentity	23	0	19	20	0	1	0
+skentity	24	0	20	21	0	1	0
+skentity	34	0	4	21	0	1	0
+skentity	37	0	1	36	0	1	0
+skentity	40	0	36	39	0	1	0
+skentity	90	0	87	89	0	1	0
+skentity	93	0	89	92	0	1	0
+skentity	96	0	92	95	0	1	0
+skentity	98	0	95	78	0	1	0
+skentity	109	0	105	107	0	1	1
+skentity	112	0	87	110	0	1	0
+skentity	114	0	110	78	0	1	0
+skconstraint	12	2	8	0	0	0	
+skconstraint	27	1	23	0	0	0	
+skconstraint	28	2	24	0	0	0	
+skconstraint	35	1	34	0	0	0	
+skconstraint	38	1	37	0	0	0	
+skconstraint	41	2	40	0	0	0	
+skconstraint	42	0	19	39	0	0	
+skconstraint	47	10	46	0	238.12472701485862	25.539838586431351	
+skconstraint	48	0	1	46	0	0	
+skconstraint	49	17	4	24	6	0	
+skconstraint	50	17	1	23	3	0	
+skconstraint	51	17	4	40	12	0	
+skconstraint	53	10	52	0	0	0	
+skconstraint	54	1	4	52	0	0	
+skconstraint	91	1	90	0	0	0	
+skconstraint	94	2	93	0	0	0	
+skconstraint	97	1	96	0	0	0	
+skconstraint	99	2	98	0	0	0	
+skconstraint	106	10	105	0	-61.875272985141365	-25.539838586431351	
+skconstraint	108	10	107	0	-61.875272985141365	25.539838586431351	
+skconstraint	113	2	112	0	0	0	
+skconstraint	115	1	114	0	0	0	
+skconstraint	116	0	110	107	0	0	
+skconstraint	117	1	52	87	0	0	
+skconstraint	118	17	110	96	3	0	
+skconstraint	119	17	89	109	9	0	
+skconstraint	120	11	92	95	25	0	
+skdimpos	50	-16.274904681111792	7.6791689897144693
+skdimpos	51	-1.7677275092334526	13.946407250220391
+skdimpos	118	-12.954437682031724	6.1322377367578653
+skdimpos	119	-0.1572458132035166	-4.9387538184818558
+skdimpos	120	2.0933057660887968	5.0303826187708225
+skref	on|revolve1/side/e3 | revolve1/side/e6	46	0
+skref	origin	52	0
+skref	revolve1/side/e12 | revolve1/side/e3	0	109
+sketch	sketch5	3	0	18	
+skhidden	1
+skframe	plane:plane1	0	0	-107	1	0	0	0	1	0
+skpoint	1	-23.388587391488471	212.01663784642136
+skpoint	2	23.189515487559657	212.01663784642136
+skpoint	3	23.189515487559657	-41.624674409382081
+skpoint	4	-23.388587391488471	-41.624674409382081
+skpoint	13	-9.1473500865919639e-233	212.01663784642136
+skpoint	15	0	0
+skentity	5	0	1	2	0	1	0
+skentity	6	0	2	3	0	1	0
+skentity	7	0	3	4	0	1	0
+skentity	8	0	4	1	0	1	0
+skconstraint	9	1	5	0	0	0	
+skconstraint	10	2	6	0	0	0	
+skconstraint	11	1	7	0	0	0	
+skconstraint	12	2	8	0	0	0	
+skconstraint	14	7	13	5	0	0	
+skconstraint	16	10	15	0	0	0	
+skconstraint	17	2	13	15	0	0	
+skref	origin	15	0
+sketch	sketch6	2	0	92	
+skhidden	1
+skpoint	42	218.86071067191912	-47.71894741844477
+skpoint	46	176.75012540664019	-61.755809817786208
+skpoint	48	-46.562009333182239	-139.22793812645202
+skpoint	50	218.86071067191912	-139.22793812645202
+skpoint	55	-46.562009333182239	-59.024838874073367
+skpoint	56	1.8114997773157009	-81.355198508201482
+skpoint	64	82.151012627302435	-112.79829996846436
+skpoint	66	170.53906246753323	-112.79829996846436
+skpoint	88	74.894022768015873	-81.355198508201482
+skentity	47	0	42	46	0	1	0
+skentity	49	0	46	66	0	1	0
+skentity	51	0	48	50	0	1	0
+skentity	53	0	50	42	0	1	0
+skentity	57	0	55	56	0	1	0
+skentity	68	0	64	66	0	1	0
+skentity	71	0	55	48	0	1	0
+skentity	89	0	56	88	0	1	0
+skentity	91	0	88	64	0	1	0
+skconstraint	52	1	51	0	0	0	
+skconstraint	54	2	53	0	0	0	
+skconstraint	67	7	66	49	0	0	
+skconstraint	69	7	66	68	0	0	
+skconstraint	70	1	68	0	0	0	
+skconstraint	72	2	71	0	0	0	
+skconstraint	90	1	89	0	0	0	
+sketch	sketch7	2	0	29	
+skpoint	6	-41.624674409382081	-45.658595835183412
+skpoint	8	-61.854330242839211	-46.921403150942808
+skpoint	13	-93.255054926409187	-48.881548453315069
+skpoint	14	-171.0301333800995	-94.015899402653773
+skpoint	17	-121.47864992978815	-90.544505787243125
+skpoint	18	-256.89818703552987	-100.03149757394299
+skpoint	22	-41.624674409382081	-61.304029830238065
+skpoint	24	-41.624674409382081	-18.326197468005887
+skentity	9	0	6	8	0	1	0
+skentity	15	4	8	14	0	1	0
+skentity	19	0	14	18	0	1	0
+skentity	26	0	22	24	0	1	1
+skconstraint	21	6	19	15	0	0	
+skconstraint	23	10	22	0	-41.624674409382081	-61.304029830238065	
+skconstraint	25	10	24	0	-41.624674409382081	-18.326197468005887	
+skconstraint	27	7	6	26	0	0	
+skconstraint	28	6	9	15	0	0	
+skref	chamfer2/extrude1/side/e7 | extrude1/side/e8 | extrude1/side/e7	0	26
+skcontrol	15	13,17
+sketch	sketch8	3	0	6	
+skframe	extrude1/side/e7	-0.48107434793224352	-41.624674409382081	-34.292533027260497	1	0	0	0	0	1
+skpoint	1	0.48107434793224352	-11.366062807922916
+skpoint	2	0.48107434793224352	-11.366062807922916
+skentity	5	1	1	0	0	6.5218875604216615	0
+skconstraint	3	10	2	0	0.48107434793224352	-11.366062807922916	
+skconstraint	4	0	1	2	0	0	
+skref	skpoint|sketch7|6	2	0
+sketch	sketch9	2	0	100	
+skhidden	1
+skpoint	6	19.773213878944585	-81.355198508201482
+skpoint	8	11.457751326557798	-113.50766041656777
+skpoint	10	3.5790498556531976	-125.07954576748511
+skpoint	11	20.644206016438595	-100.0150054600027
+skpoint	12	-31.659684437441701	-165.24858199148463
+skpoint	17	-23.036197285970282	-147.07766310359096
+skpoint	33	10.450676784297627	-191.65011874504881
+skpoint	35	62.611858893371981	-125.86449267231333
+skpoint	52	28.275604314794606	-186.33397855501846
+skpoint	53	62.611858893371981	-125.86449267231333
+skpoint	56	42.330673612138398	-139.59270027811624
+skpoint	71	-31.659684437441701	-165.24858199148463
+skpoint	72	-35.237786469300204	-175.3158722017817
+skpoint	73	10.450676784297627	-191.65011874504881
+skpoint	76	-5.7074413912805886	-190.37055792783093
+skpoint	89	74.894022768015873	-81.355198508201482
+skpoint	91	1.811499777315706	-81.355198508201482
+skentity	9	4	6	8	0	1	0
+skentity	13	4	8	12	0	1	0
+skentity	36	0	33	35	0	1	1
+skentity	54	4	33	53	0	1	0
+skentity	74	4	71	73	0	1	0
+skentity	93	0	89	91	0	1	1
+skconstraint	14	6	9	13	0	0	
+skconstraint	57	0	53	35	0	0	
+skconstraint	77	0	73	33	0	0	
+skconstraint	78	0	71	12	0	0	
+skconstraint	90	10	89	0	74.894022768015873	-81.355198508201482	
+skconstraint	92	10	91	0	1.811499777315706	-81.355198508201482	
+skref	extrude1/side/e6 | extrude2/side/e89	0	93
+skcontrol	9	6,11
+skcontrol	13	10,17
+skcontrol	54	52,56
+skcontrol	74	72,76
+sketch	sketch10	1	0	6	
+skhidden	1
+skpoint	1	-1.2106228324799438e-17	52.901966187983923
+skpoint	3	0	0
+skentity	2	1	1	0	0	14.331733182653167	0
+skconstraint	5	2	1	3	0	0	
+skref	origin	3	0
+sketch	sketch11	3	0	54	
+skhidden	1
+skframe	extrude3/end	0	-7	52.901966187983916	1	0	0	-0	0	1
+skpoint	11	0.92766178663461385	16.222130832354321
+skpoint	34	0.92766178663481624	-17.79815602562126
+skpoint	35	0.099519205182711068	-0.78801259663347389
+skpoint	38	0.92766178663457333	34.072062799597859
+skpoint	49	0.92766178663469478	-17.798156025621257
+skentity	36	2	35	34	11	17.030290649602854	0
+skentity	39	0	11	38	0	1	1
+skentity	51	0	11	49	0	1	0
+skconstraint	40	2	39	0	0	0	
+skconstraint	52	2	51	0	0	0	
+skconstraint	53	0	34	49	0	0	
+sketch	sketch12	3	0	1	
+skframe	plane:plane2	-15.25	-31.659684437441701	-165.24858199148463	1	0	0	0	0.8472508971521947	-0.53119291907441812
+scale	0.001
+pxPerMeter	1024
+padding	8
+counter	chamfer	2
+counter	extrude	5
+counter	fillet	1
+counter	plane	2
+counter	revolve	4
+counter	sketch	12
+counter	sweep	2
+feature	revolve1	revolve	base	0	0	0	360	1	1	0	24	0	0	0.10000000000000001
+planeref	4	1	0	0	0
+profile	sketch1	0
+feature	revolve2	revolve	union	0	0	0	360	1	1	0	24	0	0	0.10000000000000001
+planeref	4	1	0	0	0
+profile	sketch2	0
+feature	chamfer1	chamfer	union	0	0	0	1	1	1	0	24	0	0	3.7000000000000011
+edge	revolve2/side/e93	revolve2/side/e96/s1
+feature	plane1	plane	union	0	0	0	1	1	-107	0	24	0	0	0.10000000000000001
+planeref	3	0	0	0	0
+feature	extrude1	extrude	union	0	0	0	1	1	100	0	24	0	0	0.10000000000000001
+planeref	2	revolve1/side/e12	0	0	0
+profile	sketch5	0
+feature	extrude2	extrude	subtract	0	0	0	1	1	50	0	24	0	0	0.10000000000000001
+extrudeend	2
+profile	sketch6	0
+feature	chamfer2	chamfer	union	0	0	0	1	1	1	0	24	0	0	5.6000000000000023
+edge	extrude1/side/e7	extrude1/side/e8
+edge	extrude1/side/e6	extrude1/side/e7
+feature	sweep2	sweep	newbody	0	0	0	1	1	1	0	45	1	0	5
+fmaterial	Steel
+sweeppath	sketch7
+profile	sketch8	0
+feature	extrude3	extrude	union	0	0	0	1	1	7	0	24	0	0	0.10000000000000001
+profile	sketch10	0
+feature	revolve4	revolve	union	0	0	0	92.009999999999991	1	1	0	24	0	0	0.10000000000000001
+profile	sketch11	39
+feature	extrude5	extrude	newbody	0	0	0	1	1	17	0	24	0	0	0.10000000000000001
+thin	2	2
+profile	sketch9	0

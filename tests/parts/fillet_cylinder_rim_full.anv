@@ -1,0 +1,13 @@
+ANVIL	2
+sketch	s1	3	0	100	
+skhidden	1
+skframe		0	0	0	1	0	0	0	1	0
+skpoint	1	0	0
+skentity	2	1	1	0	0	20	0
+scale	0.001
+pxPerMeter	1024
+padding	8
+feature	cyl	extrude	base	0	0	0	1	1	8	0	24	0	0	0.1
+profile	s1	0
+feature	fillet1	fillet	union	0	0	0	1	1	1	0	24	0	0	8
+edge	cyl/side/e2	cyl/end

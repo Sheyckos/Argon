@@ -1,0 +1,330 @@
+ANVIL	2
+variable	diam1	380
+variable	length	2800
+variable	length1	2800
+material	Worn blue paint	0.33	0.42	0.36	0	0.5	1	0	1.4500000476837158	0.508
+mgraph	23
+mnode	1	texcoord	0	290	0
+mnode	2	edge	240	0	0
+mvalue	2	Radius	10	10	10
+mnode	3	noise	240	290	0
+mvalue	3	Detail	6	6	6
+mvalue	3	Roughness	0.6499999761581421	0.6499999761581421	0.6499999761581421
+mvalue	3	Scale	0.11999999731779099	0.11999999731779099	0.11999999731779099
+mnode	4	noise	240	580	0
+mvalue	4	Detail	6	6	6
+mvalue	4	Roughness	0.6000000238418579	0.6000000238418579	0.6000000238418579
+mvalue	4	Scale	0.009999999776482582	0.009999999776482582	0.009999999776482582
+mnode	6	math	480	0	0
+mnode	7	maprange	720	0	0
+mvalue	7	From Max	1.7100000381469727	1.7100000381469727	1.7100000381469727
+mvalue	7	From Min	0.5600000023841858	0.5600000023841858	0.5600000023841858
+mnode	8	maprange	480	290	0
+mvalue	8	From Max	1.149999976158142	1.149999976158142	1.149999976158142
+mvalue	8	From Min	0.15000000596046448	0.15000000596046448	0.15000000596046448
+mnode	11	ramp	720	580	0
+mstop	11	0.30000001192092896	0.10000000149011612	0.029999999329447746	0.009999999776482582
+mstop	11	0.699999988079071	0.30000001192092896	0.10000000149011612	0.02500000037252903
+mnode	12	ramp	720	870	0
+mstop	12	0.3499999940395355	1	1	1
+mstop	12	0.75	0.36859095096588135	0.36859095096588135	0.36859095096588135
+mnode	13	math	960	870	1
+mnode	14	math	960	290	1
+mnode	15	mixcolor	960	0	0
+mvalue	15	A	0.0036972397938370705	0.2271365523338318	0.4478708803653717
+mvalue	15	B	0.6200000047683716	0.6200000047683716	0.6399999856948853
+mnode	16	mixcolor	1200	0	0
+mnode	17	mixcolor	1440	0	1
+mvalue	17	Fac	1	1	1
+mnode	18	mixcolor	960	580	0
+mvalue	18	A	0.1668722778558731	0.1668722778558731	0.1668722778558731
+mvalue	18	B	0.3636039197444916	0.3636039197444916	0.3636039197444916
+mnode	20	bump	1200	870	0
+mvalue	20	Distance	0.10000000149011612	0.10000000149011612	0.10000000149011612
+mnode	21	principled	1680	0	0
+mnode	22	output	1920	0	0
+mnode	9	maprange	480	580	0
+mvalue	9	From Max	0.699999988079071	0.699999988079071	0.699999988079071
+mvalue	9	From Min	0.5799999833106995	0.5799999833106995	0.5799999833106995
+mnode	10	math	720	290	6
+mnode	5	noise	240	870	0
+mvalue	5	Detail	3	3	3
+mvalue	5	Scale	0.009999999776482582	0.009999999776482582	0.009999999776482582
+mnode	19	mixcolor	1203.5113525390625	582.6332397460938	0
+mvalue	19	B	0.744530200958252	0.744530200958252	0.744530200958252
+mlink	1	Object	3	Vector
+mlink	2	Convex	6	A
+mlink	3	Fac	6	B
+mlink	6	Value	7	Value
+mlink	1	Object	4	Vector
+mlink	4	Fac	9	Value
+mlink	2	Concave	8	Value
+mlink	9	Result	10	A
+mlink	8	Result	10	B
+mlink	1	Object	5	Vector
+mlink	5	Fac	11	Fac
+mlink	5	Fac	12	Fac
+mlink	7	Result	15	Fac
+mlink	15	Color	16	A
+mlink	10	Value	16	Fac
+mlink	11	Color	16	B
+mlink	16	Color	17	A
+mlink	12	Color	17	B
+mlink	17	Color	21	Base Color
+mlink	7	Result	14	A
+mlink	10	Value	14	B
+mlink	14	Value	21	Metallic
+mlink	7	Result	18	Fac
+mlink	18	Color	19	A
+mlink	10	Value	19	Fac
+mlink	19	Color	21	Roughness
+mlink	10	Value	13	A
+mlink	7	Result	13	B
+mlink	13	Value	20	Height
+mlink	20	Normal	21	Normal
+mlink	21	BSDF	22	Surface
+material	Steel	0.62	0.584	0.522	1	0.4	0.5	0	1.5
+facematerial	fillet1/revolve2/face2 | sweep1/side/e5	Worn blue paint
+facematerial	mirror1/1/fillet1/mirror1/1/revolve2/face2 | mirror1/1/sweep1/side/e5	Worn blue paint
+facematerial	mirror1/1/revolve2/face1	Worn blue paint
+facematerial	mirror1/1/revolve2/face2	Worn blue paint
+facematerial	mirror1/1/revolve2/side/e27	Worn blue paint
+facematerial	mirror1/1/revolve2/side/e6	Worn blue paint
+facematerial	mirror1/1/sweep1/side/e5	Worn blue paint
+facematerial	revolve2/face1	Worn blue paint
+facematerial	revolve2/face2	Worn blue paint
+facematerial	revolve2/side/e27	Worn blue paint
+facematerial	revolve2/side/e6	Worn blue paint
+facematerial	sweep1/side/e5	Worn blue paint
+sketch	sketch1	1	0	21	
+skhidden	1
+skafter	^
+skpoint	2	1.3765777295835181e-15	-3.4528826785645435e-23
+skpoint	5	2799.9999999999995	-3.452882609649053e-23
+skpoint	13	0	0
+skentity	6	0	2	5	0	1	0
+skconstraint	3	10	13	0	0	0	
+skconstraint	4	0	1	2	0	0	
+skconstraint	7	1	6	0	0	0	
+skconstraint	14	0	2	13	0	0	
+skconstraint	15	12	2	5	2800	0	length1
+skdimpos	15	216.83739057341177	357.3927358922969
+skconannot	15	1
+skref	origin	13	0
+sketch	sketch2	2	0	7	
+skhidden	1
+skafter	^
+skpoint	1	0	-1.235075987107267e-18
+skpoint	2	0	-1.235075987107267e-18
+skentity	5	1	1	0	0	190	0
+skconstraint	3	10	2	0	0	-1.235075987107267e-18	
+skconstraint	4	0	1	2	0	0	
+skconstraint	6	14	5	0	380	0	
+skdimpos	6	54.685741616349745	51.44371795520999
+skcondiameter	6
+skref	skpoint|sketch1|5	2	0
+sketch	sketch5	1	0	29	
+skhidden	1
+skafter	sweep1
+skpoint	1	9.275463177221757e-21	189.9996694899033
+skpoint	2	1.2127019099136827e-20	261.8477749503962
+skpoint	5	-51.308170800174196	261.8477749503962
+skpoint	8	-51.308170800174196	210
+skpoint	13	0	0
+skpoint	16	-321.4091872954908	0
+skpoint	17	321.4091872954908	0
+skpoint	24	1.254444804044347e-20	210
+skentity	3	0	1	2	0	1	0
+skentity	6	0	2	5	0	1	0
+skentity	9	0	5	8	0	1	0
+skentity	20	0	16	17	0	1	1
+skentity	27	0	24	8	0	1	0
+skconstraint	4	2	3	0	0	0	
+skconstraint	7	1	6	0	0	0	
+skconstraint	10	2	9	0	0	0	
+skconstraint	14	10	13	0	0	0	
+skconstraint	15	2	1	13	0	0	
+skconstraint	18	10	16	0	-321.4091872954908	0	
+skconstraint	19	10	17	0	321.4091872954908	0	
+skconstraint	21	17	8	20	420	0	diam1+40
+skconstraint	23	8	22	3	0	0	
+skconstraint	25	7	24	3	0	0	
+skconstraint	28	1	27	0	0	0	
+skdimpos	21	-41.820591858221306	-57.45427234847425
+skcondiameter	21
+skref	origin	13	0
+skref	refaxis|0	0	20
+sketch	sketch6	3	0	29	
+skafter	mirror1
+skframe	revolve2/face2	0	0	0	0	0	-1	-0	1	0
+skpoint	1	2.8406715208221773	233.78863815555945
+skpoint	4	-13.901250974851076	241.60153547231738
+skpoint	6	-12.296457280486097	223.19615662449522
+skpoint	8	4.445465215187155	215.38325930773726
+skpoint	10	19.582594016495428	225.9757408388015
+skpoint	12	17.97780032213045	244.3811196866237
+skpoint	14	1.2358778264571955	252.19401700338162
+skentity	3	1	1	0	0	18.475208614068027	1
+skentity	16	0	4	6	0	1	0
+skentity	17	0	6	8	0	1	0
+skentity	19	0	8	10	0	1	0
+skentity	21	0	10	12	0	1	0
+skentity	23	0	12	14	0	1	0
+skentity	25	0	14	4	0	1	0
+skconstraint	5	7	4	3	0	0	
+skconstraint	7	7	6	3	0	0	
+skconstraint	9	7	8	3	0	0	
+skconstraint	11	7	10	3	0	0	
+skconstraint	13	7	12	3	0	0	
+skconstraint	15	7	14	3	0	0	
+skconstraint	18	5	16	17	0	0	
+skconstraint	20	5	16	19	0	0	
+skconstraint	22	5	16	21	0	0	
+skconstraint	24	5	16	23	0	0	
+skconstraint	26	5	16	25	0	0	
+skconstraint	28	17	12	17	32	0	
+skdimpos	28	-9.201455823483444	14.786555729138229
+skpolygon	2	1	3	6	4,6,8,10,12,14	16,17,19,21,23,25	
+sketch	sketch7	3	0	51	
+skhidden	1
+skafter	plane3
+skframe	plane:plane3	8	233.78863815555945	-2.840671520822176	0	-0.9962203530306726	-0.08686200669707192	1	0	0
+skpoint	1	-18.47520861406802	-8
+skpoint	3	-18.47520861406802	8
+skpoint	6	-18.47520861406802	4.417386149137122
+skpoint	10	-9.237604307034015	8
+skpoint	12	-18.47520861406802	8
+skpoint	17	-15.999999999999995	8
+skpoint	19	-7.369341145222166	-0.6092367947428629
+skpoint	23	5.333876786629903e-15	8
+skpoint	24	5.3439829241947095e-15	19.155504912276538
+skpoint	27	-9.237604307034005	8
+skpoint	29	9.237604307034015	8
+skpoint	44	16.000000000000004	8
+skpoint	48	1.1572343976028056e-16	-8
+skentity	5	0	1	3	0	1	1
+skentity	8	0	6	3	0	1	0
+skentity	14	0	10	12	0	1	1
+skentity	20	2	19	17	6	12.190456531873993	0
+skentity	21	0	3	17	0	1	0
+skentity	25	0	23	24	0	1	1
+skentity	31	0	27	29	0	1	1
+skentity	41	0	24	17	0	1	1
+skentity	45	0	24	44	0	1	1
+skconstraint	2	10	1	0	-18.47520861406802	-8	
+skconstraint	9	2	8	0	0	0	
+skconstraint	11	10	10	0	-9.237604307034015	8	
+skconstraint	13	10	12	0	-18.47520861406802	8	
+skconstraint	16	7	15	14	0	0	
+skconstraint	22	1	21	0	0	0	
+skconstraint	26	2	25	0	0	0	
+skconstraint	28	10	27	0	-9.237604307034005	8	
+skconstraint	30	10	29	0	9.237604307034015	8	
+skconstraint	38	7	3	31	0	0	
+skconstraint	39	7	6	5	0	0	
+skconstraint	40	17	17	25	32	0	
+skconstraint	46	20	0	0	0	0	
+skconstraint	49	10	48	0	1.1572343976028056e-16	-8	
+skconstraint	50	2	23	48	0	0	
+skdimpos	40	1.4325704132604284	7.622249489729797
+skconaxis	46	25
+skconpair	46	17	44	0
+skcondiameter	40
+skref	extrude1/side/e23 | extrude1/side/e25	0	5
+skref	extrude1/end | extrude1/side/e23	0	14
+skref	extrude1/end | extrude1/side/e16	0	31
+skref	skpoint|sketch6|1	48	0
+sketch	sketch9	3	0	6	
+skhidden	1
+skafter	revolve3
+skframe	extrude1/end	16	233.78863815555945	-2.8406715208221764	0	0	-1	-0	1	0
+skpoint	1	8.881784197001252e-16	0
+skpoint	2	8.881784197001252e-16	0
+skentity	5	1	1	0	0	8.554075300938209	0
+skconstraint	3	10	2	0	8.881784197001252e-16	0	
+skconstraint	4	0	1	2	0	0	
+skref	skpoint|sketch6|1	2	0
+sketch	sketch10	3	0	11	
+skhidden	1
+skafter	chamfer1
+skframe	extrude2/end	4	233.78863815555945	-2.8406715208221764	0	0	-1	-0	1	0
+skpoint	5	8.881784197001252e-16	0
+skentity	7	1	5	0	0	8.55407530093821	1
+skentity	9	1	5	0	0	8.55407530093821	0
+skconstraint	6	10	5	0	8.881784197001252e-16	0	
+skconstraint	8	14	7	0	8.55407530093821	0	
+skconstraint	10	25	9	7	0	0	
+skref	extrude2/end | extrude2/side/e5	0	7
+scale	0.001
+pxPerMeter	1024
+padding	8
+counter	chamfer	2
+counter	circularpattern	1
+counter	extrude	3
+counter	fillet	1
+counter	knit	1
+counter	mirror	1
+counter	plane	3
+counter	revolve	3
+counter	sketch	10
+counter	sweep	1
+feature	sweep1	sweep	newbody	0	0	0	1	1	1	0	16	1	0	5
+sweeppath	sketch1
+surface	0
+profile	sketch2	0
+feature	revolve2	revolve	newbody	0	0	0	360	1	1	0	16	1	0	0.1
+surface	0
+profile	sketch5	20
+feature	knit1	knit	newbody	0	0	0	1	1	1	0	24	0	0	0.1
+surfaceface	revolve2/face2
+surfaceface	sweep1/side/e5
+surfaceopts	0	1	0.0025	1	0
+feature	fillet1	fillet	union	0	0	0	1	1	1	0	16	1	0	30.39999999999992
+segments	2
+edge	revolve2/face2	sweep1/side/e5
+feature	plane1	plane	union	0	0	0	1	1	0	90	24	0	0	0.1
+planeref	3	2	0	0	0
+planeref	1	(open) | sweep1/side/e5	2779.17742869289	-190	2.3267049770113016e-14
+feature	plane2	plane	union	0	0	0	1	1	1400	90	24	0	0	0.1
+planeref	3	2	0	0	0
+expr	offset	length1/2
+feature	mirror1	mirror	union	0	0	0	1	1	1	0	24	0	0	5
+patterntarget	revolve2
+patterntarget	knit1
+patterntarget	fillet1
+planeref	3	plane2	0	0	0
+feature	extrude1	extrude	union	0	0	0	1	1	16	0	24	0	0	0.1
+fmaterial	Steel
+profile	sketch6	0
+feature	plane3	plane	union	0	0	0	1	1	0	90	24	0	0	0.1
+planeref	2	extrude1/side/e16	0	0	0
+planeref	2	extrude1/side/e21	0	0	0
+feature	revolve3	revolve	subtract	0	0	0	360	1	1	0	24	0	0	0.1
+fmaterial	Steel
+bakeonly	1
+profile	sketch7	25
+feature	extrude2	extrude	subtract	0	0	0	1	1	-12	0	24	0	0	0.1
+bakeonly	1
+profile	sketch9	0
+feature	chamfer1	chamfer	union	0	0	0	1	1	1	0	24	0	0	2.600000000000001
+fmaterial	Steel
+bakeonly	1
+edge	extrude1/end	extrude2/side/e5
+feature	extrude3	extrude	union	0	0	0	1	1	27	0	24	0	0	0.1
+fmaterial	Steel
+bakeonly	1
+profile	sketch10	0
+feature	chamfer2	chamfer	union	0	0	0	1	1	1	0	24	0	0	2.1000000000000014
+fmaterial	Steel
+bakeonly	1
+edge	extrude3/end	extrude3/side/e9
+feature	circularpattern1	circularpattern	newbody	0	0	0	4	360	1	0	24	0	0	0.1
+fmaterial	Steel
+patterntarget	extrude1
+patterntarget	revolve3
+patterntarget	extrude2
+patterntarget	chamfer1
+patterntarget	extrude3
+patterntarget	chamfer2
+bakeonly	1
+patternaxis	0

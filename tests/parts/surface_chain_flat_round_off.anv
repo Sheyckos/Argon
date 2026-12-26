@@ -1,0 +1,34 @@
+ANVIL	2
+sketch	S_sketch	3	0	60	
+skhidden	1
+skframe		0	0	1	1	0	0	0	1	0
+skpoint	1	0	-10
+skpoint	2	0	0
+skpoint	3	5	0
+skpoint	4	5	5
+skentity	31	0	1	2	0	1	0
+skentity	32	2	3	4	2	5	0
+sketch	W_sketch	3	0	60	
+skhidden	1
+skframe		0	0	0	1	0	0	0	1	0
+skpoint	1	-4	-10
+skpoint	2	10	-10
+skpoint	3	10	9
+skpoint	4	-4	9
+skentity	31	0	1	2	0	1	0
+skentity	32	0	2	3	0	1	0
+skentity	33	0	3	4	0	1	0
+skentity	34	0	4	1	0	1	0
+scale	0.001
+pxPerMeter	1024
+padding	8
+feature	S	extrude	base	0	0	0	1	1	9	0	24	0	0	0.1
+surface	0
+profile	S_sketch	0
+feature	W	planarsurface	newbody	0	0	0	1	1	1	0	24	0	0	0.1
+profile	W_sketch	0
+feature	r1	fillet	union	0	0	0	1	1	1	0	24	0	0	2
+blendopts	2	0	0	0.1	0.1	45	0.5	0.1	0	1	0	0	0
+blendface1	S/side/e31
+blendface1	S/side/e32
+blendface2	W/face1

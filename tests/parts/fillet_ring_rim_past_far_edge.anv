@@ -1,0 +1,22 @@
+ANVIL	2
+sketch	s1	3	0	100	
+skhidden	1
+skframe		0	0	0	1	0	0	0	0	1
+skpoint	1	10	0
+skpoint	2	20	0
+skpoint	3	20	20
+skpoint	4	10	20
+skentity	11	0	1	2	0	1	0
+skentity	12	0	2	3	0	1	0
+skentity	13	0	3	4	0	1	0
+skentity	14	0	4	1	0	1	0
+skpoint	90	0	-5
+skpoint	91	0	50
+skentity	95	0	90	91	0	1	1
+scale	0.001
+pxPerMeter	1024
+padding	8
+feature	rv	revolve	base	0	0	0	360	1	1	0	24	0	0	0.1
+profile	s1	95
+feature	fillet1	fillet	union	0	0	0	1	1	1	0	24	0	0	15
+edge	rv/side/e12	rv/side/e13

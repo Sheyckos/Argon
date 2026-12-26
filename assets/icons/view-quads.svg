@@ -1,0 +1,13 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.01 7.96L11.66 11.95L19.71 6.96L13.06 2.97Z" fill="url(#view-quads-g0)"/>
+<path d="M5.01 17.06L11.66 21.05L11.66 11.95L5.01 7.96Z" fill="url(#view-quads-g1)"/>
+<path d="M11.66 21.05L19.71 16.06L19.71 6.96L11.66 11.95Z" fill="url(#view-quads-g2)"/>
+<mask id="view-quads-o0" maskUnits="userSpaceOnUse" x="3" y="0" width="19" height="23" fill="black"><rect fill="white" x="3" y="0" width="19" height="23"/><path d="M5.01 17.06L11.66 21.05L19.71 16.06L19.71 6.96L13.06 2.97L5.01 7.96Z"/></mask>
+<path d="M5.01 17.06L11.66 21.05L19.71 16.06L19.71 6.96L13.06 2.97L5.01 7.96Z" stroke-width="1.8" stroke-linejoin="round" stroke="#626262" stroke-opacity="0.32" mask="url(#view-quads-o0)"/>
+<path d="M8.335 9.955L16.385 4.965M9.035 5.465L15.685 9.455M8.335 19.055L8.335 9.955M5.01 12.51L11.66 16.5M15.685 18.555L15.685 9.455M11.66 16.5L19.71 11.51" stroke="white" stroke-opacity="0.7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<defs>
+<linearGradient id="view-quads-g0" x1="5.01" y1="2.97" x2="7.215" y2="11.95" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#AEE4FF"/><stop offset="1" stop-color="#4CB3E6"/></linearGradient>
+<linearGradient id="view-quads-g1" x1="5.01" y1="7.96" x2="6.008" y2="21.05" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#69B5DD"/><stop offset="1" stop-color="#255D7F"/></linearGradient>
+<linearGradient id="view-quads-g2" x1="11.66" y1="6.96" x2="12.867" y2="21.05" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#4A93CF"/><stop offset="1" stop-color="#1A5482"/></linearGradient>
+</defs>
+</svg>

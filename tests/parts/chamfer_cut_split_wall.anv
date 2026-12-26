@@ -1,0 +1,89 @@
+ANVIL	2
+sketch	sketch1	1	0	53	
+skhidden	1
+skpoint	1	0	0
+skpoint	3	-1.5347724523445588e-23	100
+skpoint	6	100	100
+skpoint	9	100	50
+skpoint	12	200	49.999999999999993
+skpoint	15	200	4.8466318916637503e-15
+skentity	4	0	1	3	0	1	0
+skentity	7	0	3	6	0	1	0
+skentity	10	0	6	9	0	1	0
+skentity	13	0	9	12	0	1	0
+skentity	16	0	12	15	0	1	0
+skentity	18	0	15	1	0	1	1
+skconstraint	2	10	1	0	0	0	
+skconstraint	5	2	4	0	0	0	
+skconstraint	8	1	7	0	0	0	
+skconstraint	11	2	10	0	0	0	
+skconstraint	14	1	13	0	0	0	
+skconstraint	17	2	16	0	0	0	
+skconstraint	19	1	18	0	0	0	
+skconstraint	38	11	3	6	100	0	
+skconstraint	39	11	9	12	100	0	
+skconstraint	40	11	12	15	50	0	
+skdimpos	38	-3.573946023876573	27.814049391155038
+skdimpos	39	-1.2903398916770641	39.793916709340351
+skdimpos	40	76.050194498270116	7.6065638195470697
+skref	origin	1	0
+sketch	sketch2	3	0	8	
+skframe	revolve1/side/e4	0	0	0	-2.4233159458318752e-17	0	1	0	1	0
+skpoint	1	-1.1445216303189432e-18	-1.6414088174843938e-18
+skpoint	3	-3.944304526105059e-31	0
+skentity	2	1	1	0	0	73.809771918359345	0
+skentity	5	1	3	0	0	100	1
+skconstraint	4	10	3	0	-3.944304526105059e-31	0	
+skconstraint	6	14	5	0	100	0	
+skconstraint	7	9	2	5	0	0	
+skref	chamfer1/revolve1/side/e10 | revolve1/side/e7 | revolve1/side/e7	0	5
+sketch	sketch3	3	0	21	
+skframe	plane:plane1	0	198	0	1	0	0	-0	0	1
+skpoint	1	0	-17.457960626206415
+skpoint	2	107.82262035667145	-17.457960626206415
+skpoint	3	107.82262035667145	17.457960626206415
+skpoint	4	0	17.457960626206415
+skpoint	13	0	0
+skentity	5	0	1	2	0	1	0
+skentity	6	0	2	3	0	1	0
+skentity	7	0	3	4	0	1	0
+skentity	8	0	4	1	0	1	0
+skconstraint	9	1	5	0	0	0	
+skconstraint	10	2	6	0	0	0	
+skconstraint	11	1	7	0	0	0	
+skconstraint	12	2	8	0	0	0	
+skconstraint	14	10	13	0	0	0	
+skconstraint	15	8	13	8	0	0	
+skref	origin	13	0
+sketch	sketch4	0	0	5	
+skpoint	1	-150.78114542136731	219.48873747525181
+skpoint	2	230.48830072899938	219.48873747525181
+skentity	3	0	1	2	0	1	1
+skconstraint	4	1	3	0	0	0	
+scale	0.001
+pxPerMeter	1024
+padding	8
+counter	chamfer	2
+counter	circularpattern	1
+counter	extrude	2
+counter	plane	1
+counter	revolve	1
+counter	sketch	4
+feature	revolve1	revolve	base	0	0	0	360	1	1	0	16	1	0	0.10000000000000001
+profile	sketch1	18
+feature	chamfer1	chamfer	union	0	0	0	1	1	1	0	24	0	0	13.600000000000046
+edge	revolve1/side/e10	revolve1/side/e7
+feature	extrude1	extrude	newbody	0	0	0	1	1	134	0	16	1	0	0.10000000000000001
+planeref	2	revolve1/side/e16	0	0	0
+profile	sketch2	0
+feature	chamfer2	chamfer	union	0	0	0	1	1	1	0	24	0	0	10.6
+edge	extrude1/end	extrude1/side/e2
+feature	plane1	plane	union	0	0	0	1	1	-198	0	24	0	0	0.10000000000000001
+planeref	3	1	0	0	0
+feature	extrude2	extrude	subtract	0	0	0	1	1	122	0	24	0	0	0.10000000000000001
+cutbody	revolve1
+planeref	0	on|extrude1/side/e2 | extrude1/start	-4.6293512498558551e-16	71.294764928448927	19.103374687144616
+profile	sketch3	0
+feature	circularpattern1	circularpattern	newbody	0	0	0	5	360	1	0	24	0	0	0.10000000000000001
+patternaxis	0
+planeref	1	sketch|sketch4|3	0	0	0
